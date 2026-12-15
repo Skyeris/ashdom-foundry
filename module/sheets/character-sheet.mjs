@@ -1,3 +1,4 @@
+import {sheetRoll,sessionTools} from './session-tools.mjs';
 import {hopePointsMaximum} from '../actor/hope-points.mjs';
 import {customDefinitions,actorSkill,skillChoices} from '../actor/custom-skills.mjs';
 import {usesPL,manualRadius,effectiveRadius} from '../actor/perk-radius-rules.mjs';
@@ -143,6 +144,7 @@ export class AshdomCharacterSheet extends
   async _onRender(context, options) {
 
     await super._onRender(context, options);
+    sessionTools(this);
 
     this._restoreSheetUIState();
 
@@ -1773,7 +1775,7 @@ export class AshdomCharacterSheet extends
         "</div>";
 
       await spendAmmo(this.actor,index,1);
-      await ChatMessage.create(attackMessageData({
+      await sheetRoll(this.actor, attackMessageData({
         speaker: ChatMessage.getSpeaker({ actor: this.actor }),
         flavor: `${weaponName} — Single Attack`,
         flags: {ashdom:{damage:{amount:damageRoll.total,type:damageType,dt:dtReduction,hits:1}}},
@@ -1962,9 +1964,9 @@ export class AshdomCharacterSheet extends
         "</div>";
 
       await spendAmmo(this.actor,index,1,'t');
-      await ChatMessage.create(attackMessageData({
+      await sheetRoll(this.actor, attackMessageData({
         speaker: ChatMessage.getSpeaker({ actor: this.actor }),
-        flavor: `${weaponName} — Targeted Attack`,
+        flavor: `${weaponName} — Target ${targetChoice.label}`,
         flags: {ashdom:{damage:{amount:damageRoll.total,type:damageType,dt:dt,hits:1}}},
         content,
         rolls: [attackRoll, damageRoll]
@@ -2196,9 +2198,9 @@ export class AshdomCharacterSheet extends
         "</div>";
 
       await spendAmmo(this.actor,index,BURST_AMMO[burstChoice.selected.key],'b');
-      await ChatMessage.create(attackMessageData({
+      await sheetRoll(this.actor, attackMessageData({
         speaker: ChatMessage.getSpeaker({ actor: this.actor }),
-        flavor: `${weaponName} — ${burstType.label}`,
+        flavor: `${weaponName} — ${burstType.label} ${burstChoice.selected.label}`,
         flags: {ashdom:{damage:{amount:damageRoll.total,type:damageType,dt:dt,hits:burstChoice.selected.hits}}},
         content,
         rolls: [attackRoll, damageRoll]
@@ -2228,7 +2230,7 @@ export class AshdomCharacterSheet extends
     try {
       const roll = await new Roll(formula).evaluate();
 
-      await roll.toMessage({
+      await sheetRoll(this.actor,{rolls:[roll],content:await roll.render(),
         speaker: ChatMessage.getSpeaker({ actor: this.actor }),
         flavor: `${this.actor.name} rolls ${vehicle.name || "Vehicle"} damage`
       });
@@ -2318,7 +2320,7 @@ export class AshdomCharacterSheet extends
         noteContent +
       "</div>";
 
-    await ChatMessage.create({
+    await sheetRoll(this.actor, {
       speaker: ChatMessage.getSpeaker({ actor: this.actor }),
       flavor: "Reaper Check",
       content,
@@ -2420,7 +2422,7 @@ export class AshdomCharacterSheet extends
         noteContent +
       "</div>";
 
-    await ChatMessage.create({
+    await sheetRoll(this.actor, {
       speaker: ChatMessage.getSpeaker({ actor: this.actor }),
       flavor: label,
       content,
@@ -2646,7 +2648,7 @@ export class AshdomCharacterSheet extends
       "</div>";
 
 
-    await ChatMessage.create({
+    await sheetRoll(this.actor, {
 
       speaker:
         ChatMessage.getSpeaker({

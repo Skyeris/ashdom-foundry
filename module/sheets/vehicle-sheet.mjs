@@ -1,3 +1,4 @@
+import {sheetRoll,sessionTools} from './session-tools.mjs';
 import {activateInventoryTools} from "./inventory-tools.mjs";
 import {loadPreferences,savePreferences} from "./sheet-preferences.mjs";
 import {undoResourceChange,redoResourceChange} from "../actor/resource-history.mjs";
@@ -71,6 +72,7 @@ export class AshdomVehicleSheet extends HandlebarsApplicationMixin(ActorSheetV2)
 
   async _onRender(context, options) {
     await super._onRender(context, options);
+    sessionTools(this);
     activateInventoryTools(this);
     this.element.querySelectorAll("[data-vehicle-drop], [data-cargo-drop], [data-vehicle-mod-drop]").forEach(target => {
       target.addEventListener("dragover", event => {
@@ -226,7 +228,7 @@ export class AshdomVehicleSheet extends HandlebarsApplicationMixin(ActorSheetV2)
     try {
       const roll = await new Roll(`(${String(vehicle.diceDamage || "0")}) + (${flat})`).evaluate();
       const details = String(roll.formula).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-      await ChatMessage.create({
+      await sheetRoll(this.actor, {
         speaker: ChatMessage.getSpeaker({ actor: this.actor }),
         flavor: `${this.actor.name || vehicle.name || "Vehicle"} — Damage`,
         content: `<div class="ashdom-roll-card ashdom-themed-chat-card"><div class="ashdom-roll-result" title="${details}">${Number(roll.total)}</div></div>`,
