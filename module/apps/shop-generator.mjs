@@ -26,14 +26,19 @@ export class AshdomShopGenerator extends AshdomLootGenerator {
   this.busy=true;const button=this.element.querySelector('[data-action="generate"]');if(button)button.disabled=true;
   try{
    const selection={...this.selection};
-   const items=await loadGeneratorItems();
-   const entries=markFactionItems(await mergeCustomEntries(items,'shop'),await factionEquipment(selection.faction));
-   const result=await generateShop(entries,selection,async f=>(await new Roll(f).evaluate()).total);
-   this.checks=shoppingChecks(entries,selection,Math.random,result.count);
-   this.results=result.results;
-   const factionName=selection.faction?game.packs.get('ashdom.bestiary')?.folders.get(selection.faction)?.name:'';
-   this.summary=`${selection.location}${factionName?' / '+factionName:''} - Up to ${selection.rarity} - ${selection.amount}: ${result.results.length} stocked items`;
+   Object.assign(this,await rollShop(selection));
   }catch(error){ui.notifications.warn(error.message);}
   finally{this.busy=false;if(button)button.disabled=false;if(this.rendered)await this.render({force:true});}
  }
+}
+
+export async function rollShop(selection){
+   const items=await loadGeneratorItems();
+   const entries=markFactionItems(await mergeCustomEntries(items,'shop'),await factionEquipment(selection.faction));
+   const result=await generateShop(entries,selection,async f=>(await new Roll(f).evaluate()).total);
+   const checks=shoppingChecks(entries,selection,Math.random,result.count);
+   
+   const factionName=selection.faction?game.packs.get('ashdom.bestiary')?.folders.get(selection.faction)?.name:'';
+   const summary=`${selection.location}${factionName?' / '+factionName:''} - Up to ${selection.rarity} - ${selection.amount}: ${result.results.length} stocked items`;
+   return {results:result.results,checks,summary};
 }

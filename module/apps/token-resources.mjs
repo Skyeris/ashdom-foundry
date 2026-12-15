@@ -65,7 +65,7 @@ export function registerTokenResources(){
  Hooks.on('canvasTearDown',()=>{if(tracker)tracker.hidden=true;});
  Hooks.on('updateCombat',async(combat,changes)=>{
   if(!game.user.isGM||game.users.activeGM?.id!==game.user.id||!combat.started||!(Object.hasOwn(changes,'turn')||Object.hasOwn(changes,'round')))return;
-  const actor=combat.combatant?.actor;if(!supported(actor))return;
+  const actor=combat.combatant?.actor;if(!supported(actor)||actor.getFlag('ashdom','autoResetAP')===false)return;
   try{await adjustAP(actor,'reset');}catch(error){console.error('ASHDOM AP reset',error);}
  });
 }

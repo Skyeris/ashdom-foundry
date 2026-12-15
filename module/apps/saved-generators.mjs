@@ -12,8 +12,8 @@ export async function saveGenerator(app,kind,name,copy=false,resetStock=false){r
  const records=library(),old=!copy&&records.find(r=>r.id===app.savedGeneratorId),id=old?.id??foundry.utils.randomID();
  const snapshot={selection:structuredClone(app.selection),results:structuredClone(app.results??[]),result:structuredClone(app.result??null),checks:structuredClone(app.checks??[]),summary:app.summary??''};
  if(kind==='encounter'?!snapshot.result:!snapshot.results.length)throw Error('Generate results before saving.');
- const stock=[];if(kind==='shop')for(const row of snapshot.results){const doc=await fromUuid(row.uuid);if(!doc)throw Error(`Cannot load ${row.name}.`);stock.push({...row,id:row.uuid+(row.schematic?'#schematic':''),document:row.schematic?schematicDocument(doc):doc.toObject(),value:Number(doc.system.value)||0});}
- const record={id,name,kind,snapshot,stock,merchant:structuredClone(old?.merchant??records.find(r=>r.id===app.savedGeneratorId)?.merchant??{}),initialStock:kind==='shop'?structuredClone(resetStock?stock:(old?.initialStock??stock)):undefined,revision:(old?.revision??0)+1,published:old?.published??false,updated:Date.now()};
+ const stock=kind==='shop'?await makeStock(snapshot.results):[];
+ const record={id,name,kind,snapshot,stock,schedule:old?.schedule??null,merchant:structuredClone(old?.merchant??records.find(r=>r.id===app.savedGeneratorId)?.merchant??{}),initialStock:kind==='shop'?structuredClone(resetStock?stock:(old?.initialStock??stock)):undefined,revision:(old?.revision??0)+1,published:old?.published??false,updated:Date.now()};
  await writeLibrary([...records.filter(r=>r.id!==id),record]);app.savedGeneratorId=id;return record;
  });}
 export function registerSavedGenerators(){
@@ -42,7 +42,16 @@ export function registerSavedGenerators(){
 
 export async function restoreShopStock(id){return libraryAction(async()=>{
  const rows=library(),shop=rows.find(r=>r.id===id&&r.kind==='shop');if(!shop)throw Error('Shop not found.');
+ await restoreBaseline(shop);shop.revision=(shop.revision??0)+1;shop.updated=Date.now();await writeLibrary(rows);return shop;
+});}
+
+export async function restoreBaseline(shop){
  let baseline=shop.initialStock;
  if(!baseline){baseline=[];for(const row of shop.snapshot.results??[]){const existing=shop.stock.find(s=>s.uuid===row.uuid&&Boolean(s.schematic)===Boolean(row.schematic));const doc=existing?null:await fromUuid(row.uuid);if(!existing&&!doc)throw Error(`Cannot restore ${row.name}.`);baseline.push({...structuredClone(existing??{}),...structuredClone(row),id:row.uuid+(row.schematic?'#schematic':''),document:existing?.document??(row.schematic?schematicDocument(doc):doc.toObject()),value:existing?.value??(Number(doc.system.value)||0)});}}
- shop.initialStock=structuredClone(baseline);shop.stock=structuredClone(baseline);shop.revision=(shop.revision??0)+1;shop.updated=Date.now();await writeLibrary(rows);return shop;
-});}
+ shop.initialStock=structuredClone(baseline);shop.stock=structuredClone(baseline);
+ shop.snapshot.results=shop.stock.map(({document,value,id,...row})=>row);
+}
+export async function makeStock(results){
+ const stock=[];for(const row of results){const doc=await fromUuid(row.uuid);if(!doc)throw Error(`Cannot load ${row.name}.`);stock.push({...row,id:row.uuid+(row.schematic?'#schematic':''),document:row.schematic?schematicDocument(doc):doc.toObject(),value:Number(doc.system.value)||0});}
+ return stock;
+}
