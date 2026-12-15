@@ -8,12 +8,25 @@ export function advanceEffects(effects,unit,amount) {
  return changed?result:null;
 }
 let queue=Promise.resolve();
-function enqueue(task){queue=queue.then(task).catch(error=>console.error('ASHDOM effect timer',error));}
+function enqueue(task){
+ const next=queue.then(task);
+ queue=next.catch(error=>console.error('ASHDOM effect timer',error));
+ return next;
+}
+export function manualTick(actor,unit){
+ if(!actor.isOwner||!['minutes','rounds'].includes(unit)) throw Error('Select an owned actor and a valid time unit.');
+ return enqueue(async()=>{
+  if(!advanceEffects(actor.toObject().system.effects??[],unit,1)) return ui.notifications.info('No active effects in '+unit+'.');
+  await tick([actor],unit,1);
+ });
+}
 function authoritative(){return game.users.activeGM?.id===game.user.id;}
 async function tick(actors,unit,amount){
  for(const actor of actors) {
-  const effects=advanceEffects(actor.toObject().system.effects??[],unit,amount);
-  if(effects){const previous=actor.toObject().system.effects??[];const expired=effects.filter((e,i)=>e.expired&&!previous[i]?.expired).map(e=>e.name||'Temporary effect');await actor.update({'system.effects':effects},{ashdomTimer:true,ashdomExpired:expired});}
+  const previous=actor.system.effects;
+  if (!previous?.some(e=>e.active && e.unit===unit && e.remaining>0)) continue;
+  const effects=advanceEffects(actor.toObject().system.effects,unit,amount);
+  if(effects){const expired=effects.filter((e,i)=>e.expired&&!previous[i]?.expired).map(e=>e.name||'Temporary effect');await actor.update({'system.effects':effects},{ashdomTimer:true,ashdomExpired:expired});}
  }
 }
 export function registerEffectTimers(){
