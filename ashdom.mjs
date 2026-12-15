@@ -5,6 +5,8 @@ import {registerPerkRadii} from './module/apps/perk-radii.mjs';
 import {registerSavedGenerators} from "./module/apps/saved-generators.mjs";
 import {registerShopTrading} from "./module/apps/shop-trading.mjs";
 registerSavedGenerators();
+import {registerClock} from './module/apps/campaign-clock.mjs';
+registerClock();
 registerShopTrading();
 import {registerEnhancementHooks} from "./module/actor/sheet-enhancements.mjs";
 registerEnhancementHooks();
