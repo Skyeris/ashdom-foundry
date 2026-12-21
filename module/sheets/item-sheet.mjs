@@ -75,6 +75,7 @@ export class AshdomItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
 
   _restoreEditorState() {
     const restore = () => {
+      if (!this.element?.isConnected) return;
       const editor = this.element.querySelector(".ashdom-item-editor");
       const windowContent = this.element.closest(".window-content");
       if (editor && Number.isFinite(this._editorScrollTop)) {
@@ -171,3 +172,4 @@ export class AshdomItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
     await this.item.update(formData.object);
   }
 }
+

@@ -207,6 +207,7 @@ export class AshdomCharacterSheet extends
   _restoreSheetUIState() {
 
     const restore = () => {
+      if (!this.element?.isConnected) return;
       const scrollPositions = this._tabScrollPositions;
 
       if (scrollPositions) {
@@ -2666,3 +2667,4 @@ export class AshdomCharacterSheet extends
   }
 
 }
+
