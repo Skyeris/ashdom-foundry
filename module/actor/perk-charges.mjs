@@ -1,6 +1,8 @@
 const STATS=['FRT','OBS','REF','MGT','UND','LCK','APL'];
 export function evaluateChargeFormula(formula,primary){
- const input=String(formula).toUpperCase().replace(/\s+/g,'');
+ // Highest Base FORMULA excludes bonuses and temporary modifiers.
+ const input=String(formula).replace(/\bhighestBase\b/gi, () =>
+   String(Math.max(0, ...STATS.map(stat => Number(primary?.[stat.toLowerCase()]?.base) || 0)))).toUpperCase().replace(/\s+/g,'');
  const tokens=input.match(/\d+(?:\.\d+)?|[A-Z]+|[()+*/,-]/g)||[];
  if(tokens.join('')!==input||tokens.length>100)throw Error('Invalid charge formula');
  let i=0;
@@ -11,6 +13,9 @@ export function evaluateChargeFormula(formula,primary){
 }
 export function inferChargeFormula(note){
  const text=String(note??'').replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ');
+ if (/up to your highest Base FORMULA\s*\/\s*3\b/i.test(text) && /Chance check/i.test(text)) {
+   return {formula:'ceil(highestBase / 3)',review:false,resetRest:true};
+ }
  if(!/charges?|up to (?:your )?(?:FRT|OBS|REF|MGT|UND|LCK|APL)/i.test(text))return null;
  if(/\b(?:rank|level)\s*\d|increases? .*charges|restore.*charge|Max Perk Charges/i.test(text))return {formula:'',review:true};
  const match=text.match(/(?:up to|charges? (?:equal to|of))\s+(?:your\s+)?(FRT|OBS|REF|MGT|UND|LCK|APL)\s*\/\s*(\d+)/i);
@@ -22,7 +27,7 @@ export function syncPerkCharges(system){
  system.chargeSources??={};system.chargeTrackers??=[];const counts={};
  for(const perk of system.perks??[]){const key=JSON.stringify([perk.name,counts[perk.name]=(counts[perk.name]??0)+1]);const note=String(perk.note??'');if(system.chargeSources[key]===note)continue;
  const inferred=inferChargeFormula(note);let tracker=system.chargeTrackers.find(t=>t.sourceKey===key);
- if(inferred){if(!tracker){tracker={name:perk.name,current:0,max:0,formula:inferred.formula,autoFormula:inferred.formula,sourceKey:key,review:inferred.review};system.chargeTrackers.push(tracker);try{tracker.current=evaluateChargeFormula(tracker.formula,system.primary);}catch{}}else if(tracker.formula===tracker.autoFormula){tracker.formula=inferred.formula;tracker.autoFormula=inferred.formula;tracker.review=inferred.review;}}
+ if(inferred){if(!tracker){tracker={resetRest:!!inferred.resetRest,name:perk.name,current:0,max:0,formula:inferred.formula,autoFormula:inferred.formula,sourceKey:key,review:inferred.review};system.chargeTrackers.push(tracker);try{tracker.current=evaluateChargeFormula(tracker.formula,system.primary);}catch{}}else if(tracker.formula===tracker.autoFormula){tracker.formula=inferred.formula;tracker.autoFormula=inferred.formula;tracker.review=inferred.review;}}
  system.chargeSources[key]=note;
  }preparePerkCharges(system);
 }
