@@ -371,6 +371,7 @@ export class AshdomCharacterSheet extends
           if (!component || !Number.isInteger(index) || !armors[index]) return;
 
           const armor = armors[index];
+          armor[component.ratingField+"SourceUuid"] = item.uuid ?? "";
           armor[component.nameField] = String(item.name ?? "");
 
           for (const key of ["ac", "n", "l", "f", "p", "e", "dr", "rr"]) {
@@ -446,7 +447,7 @@ export class AshdomCharacterSheet extends
         const source = item.system.toObject?.() ?? item.system;
         const entries = foundry.utils.deepClone(this.actor.toObject().system[collection] ?? []);
         if (collection === "perks") {
-          entries.push({ name: item.name, type: item.type === "skillSpec" ? "Skill Spec" : source.perkType || "Trait", note: source.note ?? "", rank: Number(source.rank) || 0, radius: manualRadius({...source,name:item.name}), radiusUsePL: usesPL(source) });
+          entries.push({ sourceUuid: item.uuid ?? "", name: item.name, type: item.type === "skillSpec" ? "Skill Spec" : source.perkType || "Trait", note: source.note ?? "", rank: Number(source.rank) || 0, radius: manualRadius({...source,name:item.name}), radiusUsePL: usesPL(source) });
         } else if (collection === "weapons") {
           entries.push({ ...foundry.utils.deepClone(source), name: item.name, sourceUuid: item.uuid ?? "", mods: foundry.utils.deepClone(source.mods ?? []), itemType: source.itemType || source.subcategory || source.category || "", capacityCurrent: source.capacityCurrent ?? source.capacityMax ?? 0 });
         } else return;

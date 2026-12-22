@@ -1,0 +1,8606 @@
+{
+  "package": "ashdom",
+  "version": "0.8.4",
+  "changes": {
+    "weapons.FBrCesVBRyp0QjBE": {
+      "type": "weapon",
+      "fields": {
+        "note": [
+          [
+            ""
+          ],
+          "Ammo: 7.62",
+          []
+        ]
+      }
+    },
+    "weapons.IIALIPTC3V8uSxHd": {
+      "type": "weapon",
+      "fields": {
+        "note": [
+          [
+            ""
+          ],
+          "Ammo: .22",
+          []
+        ]
+      }
+    },
+    "weapons.JnlEg0ZAvCwCFTLT": {
+      "type": "weapon",
+      "fields": {
+        "ac": [
+          [
+            -2
+          ],
+          0,
+          []
+        ],
+        "concealedNote": [
+          [
+            "Materials: Gun Parts 5 lbs\nMin MGT: 5\nQualities: H1, Rechamber (44)"
+          ],
+          "Materials: Gun Parts 5 lbs\nMin MGT: 5\nQualities: H1, Rechamber (.44)",
+          []
+        ],
+        "note": [
+          [
+            ""
+          ],
+          "Ammo: .357",
+          []
+        ]
+      }
+    },
+    "weapons.PMGzvi2V2Jylb1EN": {
+      "type": "weapon",
+      "fields": {
+        "note": [
+          [
+            ""
+          ],
+          "Ammo: .357",
+          []
+        ]
+      }
+    },
+    "weapons.TduhoRzuQLHPYFb4": {
+      "type": "weapon",
+      "fields": {
+        "ammoType": [
+          [
+            "5.56"
+          ],
+          ".22",
+          []
+        ],
+        "note": [
+          [
+            ""
+          ],
+          "Ammo: .22",
+          []
+        ]
+      }
+    },
+    "weapons.XFRyALUqxeUJCJ3o": {
+      "type": "weapon",
+      "fields": {
+        "ammoType": [
+          [
+            "7.62"
+          ],
+          "5.56",
+          []
+        ],
+        "note": [
+          [
+            "Qualities: Line\nYou can only hit up to three targets with one Attack Roll on the line of attack."
+          ],
+          "Ammo: 5.56\nQualities: Line\nYou can only hit up to three targets with one Attack Roll on the line of attack.",
+          []
+        ]
+      }
+    },
+    "weapons.YiBoJbsmvH5DjW0O": {
+      "type": "weapon",
+      "fields": {
+        "note": [
+          [
+            ""
+          ],
+          "Ammo: 5.56",
+          []
+        ]
+      }
+    },
+    "weapons.aPW142rwj4K4KTcc": {
+      "type": "weapon",
+      "fields": {
+        "note": [
+          [
+            ""
+          ],
+          "Ammo: .44",
+          []
+        ]
+      }
+    },
+    "weapons.fgKDNPljeR9MJYeI": {
+      "type": "weapon",
+      "fields": {
+        "note": [
+          [
+            ""
+          ],
+          "Ammo: .308",
+          []
+        ]
+      }
+    },
+    "weapons.gWQ0BDpMTsEW1kEm": {
+      "type": "weapon",
+      "fields": {
+        "note": [
+          [
+            ""
+          ],
+          "Ammo: 5.56",
+          []
+        ]
+      }
+    },
+    "weapons.hA3VUnlrrMHzvQUq": {
+      "type": "weapon",
+      "fields": {
+        "note": [
+          [
+            ""
+          ],
+          "Ammo: .308",
+          []
+        ]
+      }
+    },
+    "weapons.kAyUzTR3UuIvVmj7": {
+      "type": "weapon",
+      "fields": {
+        "note": [
+          [
+            "Qualities: Line\nYou can only hit up to three targets with one Attack Roll on the line of attack."
+          ],
+          "Ammo: 7.62\nQualities: Line\nYou can only hit up to three targets with one Attack Roll on the line of attack.",
+          []
+        ]
+      }
+    },
+    "weapons.kPUCfFGF2QrUWFdS": {
+      "type": "weapon",
+      "fields": {
+        "ammoType": [
+          [
+            ".308"
+          ],
+          "5.56",
+          []
+        ],
+        "note": [
+          [
+            ""
+          ],
+          "Ammo: 5.56",
+          []
+        ]
+      }
+    },
+    "weapons.kZ3x77PgL7yZYQBl": {
+      "type": "weapon",
+      "fields": {
+        "burstLimit": [
+          [
+            "Duo"
+          ],
+          "Spray",
+          []
+        ],
+        "note": [
+          [
+            ""
+          ],
+          "Ammo: .357",
+          []
+        ]
+      }
+    },
+    "weapons.nnQOSdkRPU3wnXB8": {
+      "type": "weapon",
+      "fields": {
+        "note": [
+          [
+            ""
+          ],
+          "Ammo: 7.62",
+          []
+        ]
+      }
+    },
+    "weapons.om6KnxMFLpa68SPN": {
+      "type": "weapon",
+      "fields": {
+        "note": [
+          [
+            ""
+          ],
+          "Ammo: 5.56",
+          []
+        ]
+      }
+    },
+    "weapons.p2NeuW3ryI2lOtSk": {
+      "type": "weapon",
+      "fields": {
+        "burstLimit": [
+          [
+            "Duo"
+          ],
+          "Spray",
+          []
+        ],
+        "note": [
+          [
+            ""
+          ],
+          "Ammo: .45",
+          []
+        ]
+      }
+    },
+    "weapons.pPHdoi2ZXimd9urX": {
+      "type": "weapon",
+      "fields": {
+        "ammoType": [
+          [
+            "7.62"
+          ],
+          ".308",
+          []
+        ],
+        "note": [
+          [
+            ""
+          ],
+          "Ammo: .308",
+          []
+        ]
+      }
+    },
+    "weapons.xsLokG2srIpZfOJU": {
+      "type": "weapon",
+      "fields": {
+        "note": [
+          [
+            ""
+          ],
+          "Ammo: .44",
+          []
+        ]
+      }
+    },
+    "weapons.z3mGZNKZxqE5qSGD": {
+      "type": "weapon",
+      "fields": {
+        "ac": [
+          [
+            -2
+          ],
+          0,
+          []
+        ],
+        "ammoType": [
+          [
+            "5.56"
+          ],
+          "7.62",
+          []
+        ],
+        "dt": [
+          [
+            -5
+          ],
+          -10,
+          []
+        ],
+        "note": [
+          [
+            ""
+          ],
+          "Ammo: 7.62",
+          []
+        ]
+      }
+    },
+    "perks.2sxxhzZ3pRQksodG": {
+      "type": "perk",
+      "fields": {
+        "note": [
+          [
+            "R1 Requirements: FRT 9, Level >4, Healing (M)\n\nThe Healing Factor heal now occurs when you are Stunned, Unconscious, or Comatose, but it does not wake you up. You can remove Bleed on yourself as a Free Action once a turn. You can also regenerate a missing Arm, Leg, or Eye after an R&R if you lost it."
+          ],
+          "R1 Requirements: FRT 9, Level >4, Healing Factor (M)\n\nThe Healing Factor heal now occurs when you are Stunned, Unconscious, or Comatose, but it does not wake you up. You can remove Bleed on yourself as a Free Action once a turn. You can also regenerate a missing Arm, Leg, or Eye after an R&R if you lost it.",
+          []
+        ]
+      }
+    },
+    "perks.92LZwxd3r9uzvcNI": {
+      "type": "perk",
+      "fields": {
+        "note": [
+          [
+            "R1 Requirements: OBS 5\n\nWhen you are driving a Vehicle, increase the Vehicle’s AP by +5, all Speed and Stunt penalties are halved, and when repairing Vehicles apply an additional 1d10+10 HP."
+          ],
+          "R1 Requirements: OBS 5, Pilot 20\n\nWhen you are driving a Vehicle, increase the Vehicle’s AP by +5, all Speed and Stunt penalties are halved, and when repairing Vehicles apply an additional 1d10+10 HP.",
+          []
+        ]
+      }
+    },
+    "perks.B9gU3cObqF3vemhz": {
+      "type": "perk",
+      "fields": {
+        "note": [
+          [
+            "R1 Requirements: OBS 1\nR1 Requirements: OBS 2\n\nFor each rank in this perk you get Base DE +4, Base SQ +1, and ignore up to -2 Hit Chance penalty."
+          ],
+          "R1 Requirements: OBS 1\nR2 Requirements: OBS 1\n\nFor each rank in this perk you get Base DE +4, Base SQ +1, and ignore up to -2 Hit Chance penalty.",
+          []
+        ]
+      }
+    },
+    "perks.NMyM472y2gd59Rbg": {
+      "type": "perk",
+      "fields": {
+        "note": [
+          [
+            "R1 Requirements: LCK <4, Human (R)\n\nYou get Base Max HP +50. For one charge and 4 AP, you can heal up to 25% of your Max HP. You can do this up to your FRT/2 and it resets after an R&R."
+          ],
+          "R1 Requirements: LCK <4, Human (R)\n\nFor one charge when a Chance check is required, you can roll your highest Skill instead. You can do this up to your highest Base FORMULA/3 and it resets after an R&R.",
+          []
+        ]
+      }
+    },
+    "perks.S9vOYSTiTadX3pA3": {
+      "type": "perk",
+      "fields": {
+        "note": [
+          [
+            "R1 Requirements: APL 9, Level >4, *Charm 20, *Mysticism 20\n\nAnytime you fail a check, for one charge you have the option to reroll. This can be done after learning the result of the failed check. You can do this up to your APL/2 and it resets after an R&R."
+          ],
+          "R1 Requirements: APL 9, Level >4, *Charm 25, *Mysticism 25\n\nAnytime you fail a check, for one charge you have the option to reroll. This can be done after learning the result of the failed check. You can do this up to your APL/2 and it resets after an R&R.",
+          []
+        ]
+      }
+    },
+    "perks.ThFGNcyVayLQ0Vk2": {
+      "type": "perk",
+      "fields": {
+        "note": [
+          [
+            "R1 Requirements: REF 10, LCK 6, Level >4, *Melee Weapons 20, *Unarmed 20\n\nFor one charge, if you hit, but it's not a Critical Success, you can roll Acrobatics -10. If you succeed, your attack becomes a Critical Success. If you fail, nothing happens and you expend a charge of this Perk. You cannot use this Perk if the initial roll of the attack is a Critical Failure. You can do this up to your REF/2 and it resets after an R&R. You can do this with the Throwing Action as well."
+          ],
+          "R1 Requirements: REF 10, LCK 6, Level >4, *Melee Weapons 25, *Unarmed 25\n\nFor one charge, if you hit, but it's not a Critical Success, you can roll Acrobatics -10. If you succeed, your attack becomes a Critical Success. If you fail, nothing happens and you expend a charge of this Perk. You cannot use this Perk if the initial roll of the attack is a Critical Failure. You can do this up to your REF/2 and it resets after an R&R. You can do this with the Throwing Action as well.",
+          []
+        ]
+      }
+    },
+    "perks.VsMuMGl5y7YLArUN": {
+      "type": "perk",
+      "fields": {
+        "note": [
+          [
+            "You get Base APL +2 and Base Social Skills and Base Medicine get +3. However, you get Base MGT -1 and Base -2 to all Combat Skills."
+          ],
+          "Only Ogres can get this Trait. You get to Tag the Unarmed skill for free and get +10 Flat Damage to Unarmed. However, you get Base -5 to Electronics, Engineer, Gunsmith, Sleight of Hand, and Knowledge Skills.",
+          []
+        ]
+      }
+    },
+    "perks.gmYictpZTgwtUHwW": {
+      "type": "perk",
+      "fields": {
+        "note": [
+          [
+            "R1 Requirements: UND 5, Level >4, One With Nature (M), Animal Handling 20\n\nFor one charge and 4 AP, choose one Creature you can see within 50 ft of you. Roll Attacker Animal Handling vs. Defender Logic or WP. Whichever is higher. You are the Attacker. If the target fails, they will be under your control for one minute. While under your control, you can tell them what to do telepathically but only within 50 ft. You cannot command them to harm themselves in a way that would cause them to kill themselves. If they succeed, nothing happens. The target can attempt to break free of the domination by rolling WP -8 at the end of their turn. If they succeed they will break free from the domination. If they fail they’ll remain under your control. For each size above Medium, the Creature gets +2 to the domination check. You can do this up to UND/4 and it resets after an R&R. At Level 8 change the charges from UND/4 to UND/3. At Level 12 change the charges from UND/3 to UND/2."
+          ],
+          "R1 Requirements: UND 5, Level >4, One With Nature (M), Animal Handling 25\n\nFor one charge and 4 AP, choose one Creature you can see within 50 ft of you. Roll Attacker Animal Handling vs. Defender Logic or WP. Whichever is higher. You are the Attacker. If the target fails, they will be under your control for one minute. While under your control, you can tell them what to do telepathically but only within 50 ft. You cannot command them to harm themselves in a way that would cause them to kill themselves. If they succeed, nothing happens. The target can attempt to break free of the domination by rolling WP -8 at the end of their turn. If they succeed they will break free from the domination. If they fail they’ll remain under your control. For each size above Medium, the Creature gets +2 to the domination check. You can do this up to UND/4 and it resets after an R&R. At Level 8 change the charges from UND/4 to UND/3. At Level 12 change the charges from UND/3 to UND/2.",
+          []
+        ]
+      }
+    },
+    "perks.gogsvlQBYJivFrlg": {
+      "type": "perk",
+      "fields": {
+        "note": [
+          [
+            "You get Base SQ +4 and Base AP +2. However, you get Base FRT -1 and Base Max HP -3 every Level Up"
+          ],
+          "You get Base SQ +4 and Base AP +2. However, you get Base FRT -1 and Base Max HP -3 every Level Up.",
+          []
+        ]
+      }
+    },
+    "perks.hHv7dkYOXpuNPeWp": {
+      "type": "perk",
+      "fields": {
+        "note": [
+          [
+            "R1 Requirements: MGT 9, Level >4, Heavy Guns 20\n\nFor Machine Guns inflict AC -2 and reduce the AP cost for Targeted and Burst Attacks by -1."
+          ],
+          "R1 Requirements: MGT 9, Level >4, Heavy Guns 25\n\nFor Machine Guns inflict AC -2 and reduce the AP cost for Targeted and Burst Attacks by -1.",
+          []
+        ]
+      }
+    },
+    "perks.mVofLirauwOc9v7E": {
+      "type": "perk",
+      "fields": {
+        "note": [
+          [
+            "R1 Requirements: REF 10, Level >4, Sneak 20, *Archery 20, *Energy Weapons 20, *Heavy Guns 20, *Light Guns 20, *Melee Weapons 20, *Unarmed 20\n\nWhile Sneaking, get +10 Flat Damage. On your first successful attack in or before combat, only while Sneaking, the first attack you do ignores all DT and DR and inflicts quadruple damage after rolling for one attack to a target. For Burst Attacks this only applies to the first hit.This happens before Critical Successes. If you do this with an H1 Melee Weapon or an Unarmed Attack, inflict 10 Bleed. If you do an attack that includes multiple Attack Rolls, it only applies to the first Attack Roll."
+          ],
+          "R1 Requirements: REF 10, Level >4, Sneak 25, *Archery 25, *Energy Weapons 25, *Heavy Guns 25, *Light Guns 25, *Melee Weapons 25, *Unarmed 25\n\nWhile Sneaking, get +10 Flat Damage. On your first successful attack in or before combat, only while Sneaking, the first attack you do ignores all DT and DR and inflicts quadruple damage after rolling for one attack to a target. For Burst Attacks this only applies to the first hit.This happens before Critical Successes. If you do this with an H1 Melee Weapon or an Unarmed Attack, inflict 10 Bleed. If you do an attack that includes multiple Attack Rolls, it only applies to the first Attack Roll.",
+          []
+        ]
+      }
+    },
+    "perks.xOnA3exrxDyUi1Du": {
+      "type": "perk",
+      "fields": {
+        "note": [
+          [
+            "R1 Requirements: OBS 9, Level >4, *Archery 20, *Heavy Guns 20, *Energy Weapons 20, *Light Guns 20\n\nFor one charge, double the reduction for AC and DT for one Attack Roll after applying all bonuses. You must declare this before you roll. For Burst Attacks this only applies to the first hit. You can do this up to your OBS and it resets after an R&R."
+          ],
+          "R1 Requirements: OBS 9, Level >4, *Archery 25, *Heavy Guns 25, *Energy Weapons 25, *Light Guns 25\n\nFor one charge, double the reduction for AC and DT for one Attack Roll after applying all bonuses. You must declare this before you roll. For Burst Attacks this only applies to the first hit. You can do this up to your OBS and it resets after an R&R.",
+          []
+        ]
+      }
+    },
+    "ammunition.DsH0Pkq3KJI02yHD": {
+      "type": "ammunition",
+      "fields": {
+        "rarity": [
+          [
+            "Radical"
+          ],
+          "Atomic",
+          []
+        ]
+      }
+    },
+    "ammunition.ekr0eYGcrA55rd54": {
+      "type": "ammunition",
+      "fields": {
+        "rarity": [
+          [
+            "Common"
+          ],
+          "Rare",
+          []
+        ]
+      }
+    },
+    "armor.2Jt3eeYN8tqpg7bH": {
+      "type": "armor",
+      "fields": {
+        "ratings.l.armorSet": [
+          [
+            12
+          ],
+          13,
+          []
+        ]
+      }
+    },
+    "armor.7G7yIeKAVFFVZQCH": {
+      "type": "armor",
+      "fields": {
+        "ratings.e.armorSet": [
+          [
+            15
+          ],
+          13,
+          []
+        ],
+        "weight": [
+          [
+            10
+          ],
+          8,
+          []
+        ]
+      }
+    },
+    "armor.HuvufCBJlxhFYrAq": {
+      "type": "armor",
+      "fields": {
+        "ratings.e.armorSet": [
+          [
+            19
+          ],
+          17,
+          []
+        ],
+        "weight": [
+          [
+            10
+          ],
+          8,
+          []
+        ]
+      }
+    },
+    "armor.IdZjNZPt4kbZGi19": {
+      "type": "armor",
+      "fields": {
+        "rarity": [
+          [
+            "Radical"
+          ],
+          "Atomic",
+          []
+        ],
+        "value": [
+          [
+            545
+          ],
+          525,
+          []
+        ]
+      }
+    },
+    "armor.K7l2c79uiOzs5emF": {
+      "type": "armor",
+      "fields": {
+        "ratings.rr.armorSet": [
+          [
+            0
+          ],
+          10,
+          []
+        ],
+        "weight": [
+          [
+            20
+          ],
+          25,
+          []
+        ]
+      }
+    },
+    "armor.NBJEZF4m2m1KTvtb": {
+      "type": "armor",
+      "fields": {
+        "ratings.l.armorSet": [
+          [
+            17
+          ],
+          15,
+          []
+        ],
+        "ratings.n.armorSet": [
+          [
+            28
+          ],
+          30,
+          []
+        ]
+      }
+    },
+    "armor.P5wEjPOdD2mOF4MR": {
+      "type": "armor",
+      "fields": {
+        "ratings.ac.armorSet": [
+          [
+            8
+          ],
+          5,
+          []
+        ],
+        "ratings.n.armorSet": [
+          [
+            5
+          ],
+          3,
+          []
+        ]
+      }
+    },
+    "armor.REqIY1ss8QPMLmDM": {
+      "type": "armor",
+      "fields": {
+        "rarity": [
+          [
+            "Radical"
+          ],
+          "Atomic",
+          []
+        ]
+      }
+    },
+    "armor.SsUXLcgvCui3TiIW": {
+      "type": "armor",
+      "fields": {
+        "rarity": [
+          [
+            "Radical"
+          ],
+          "Atomic",
+          []
+        ]
+      }
+    },
+    "armor.hnlLrZkhUm0SBfk0": {
+      "type": "armor",
+      "fields": {
+        "weight": [
+          [
+            3
+          ],
+          5,
+          []
+        ]
+      }
+    },
+    "armor.rbrnJ2iQXFWehioS": {
+      "type": "armor",
+      "fields": {
+        "weight": [
+          [
+            25
+          ],
+          30,
+          []
+        ]
+      }
+    },
+    "armor.re6eu6ABqOWJH0cF": {
+      "type": "armor",
+      "fields": {
+        "ratings.l.armorSet": [
+          [
+            17
+          ],
+          15,
+          []
+        ],
+        "ratings.n.armorSet": [
+          [
+            28
+          ],
+          30,
+          []
+        ]
+      }
+    },
+    "armor.uEjT9yGvU5cjjPDq": {
+      "type": "armor",
+      "fields": {
+        "value": [
+          [
+            17
+          ],
+          20,
+          []
+        ]
+      }
+    },
+    "armor.w08habldkP7H1kBB": {
+      "type": "armor",
+      "fields": {
+        "rarity": [
+          [
+            "Radical"
+          ],
+          "Atomic",
+          []
+        ],
+        "value": [
+          [
+            545
+          ],
+          525,
+          []
+        ]
+      }
+    },
+    "armor.zhITI09ouppi1Ly2": {
+      "type": "armor",
+      "fields": {
+        "ratings.dr.helmet": [
+          [
+            20
+          ],
+          30,
+          []
+        ]
+      }
+    },
+    "bestiary.0ESlaxmCQe074bD6": {
+      "type": "npc",
+      "fields": {
+        "immunities": [
+          [
+            "Radiation"
+          ],
+          "Knock Down, Radiation",
+          []
+        ],
+        "secondary.ap.modifier": [
+          [
+            0
+          ],
+          2,
+          []
+        ],
+        "secondary.de.modifier": [
+          [
+            4
+          ],
+          3,
+          []
+        ],
+        "secondary.sq.modifier": [
+          [
+            4
+          ],
+          6,
+          []
+        ],
+        "secondary.st.modifier": [
+          [
+            4
+          ],
+          6,
+          []
+        ],
+        "secondary.wp.modifier": [
+          [
+            4
+          ],
+          6,
+          []
+        ],
+        "weapons.0.range": [
+          [
+            5
+          ],
+          15,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.0KspPM5eZ2wWa7sG": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.range": [
+          [
+            50
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "9mm SMG [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.0VXWnjNhtXH7HYlv": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.flatDamage": [
+          [
+            8
+          ],
+          13,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ],
+        "weapons.2.flatDamage": [
+          [
+            14
+          ],
+          17,
+          [
+            [
+              "weapons",
+              2,
+              "Pickaxe [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.2.range": [
+          [
+            5
+          ],
+          10,
+          [
+            [
+              "weapons",
+              2,
+              "Pickaxe [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.2.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "unarmed",
+          [
+            [
+              "weapons",
+              2,
+              "Pickaxe [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.0kXTcOqKhXMTOA3O": {
+      "type": "npc",
+      "fields": {
+        "skills.animalHandling.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.blacksmith.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.chemistry.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.electronics.modifier": [
+          [
+            0
+          ],
+          20,
+          []
+        ],
+        "skills.engineer.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.gunsmith.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ]
+      }
+    },
+    "bestiary.0xnBQkqUvj7h4K4x": {
+      "type": "npc",
+      "fields": {
+        "skills.insight.modifier": [
+          [
+            0
+          ],
+          15,
+          []
+        ],
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.1DIoPNf6SV6MxlrF": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.range": [
+          [
+            50
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "9mm SMG [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.1dFfFzU9s4JuQSbB": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.range": [
+          [
+            50
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "9mm SMG [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.2MsYq2MdUlWV4vsP": {
+      "type": "npc",
+      "fields": {
+        "secondary.st.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "skills.pilot.modifier": [
+          [
+            0
+          ],
+          15,
+          []
+        ],
+        "weapons.1.flatDamage": [
+          [
+            12
+          ],
+          11,
+          [
+            [
+              "weapons",
+              1,
+              "Bowie Knife"
+            ]
+          ]
+        ],
+        "weapons.3.range": [
+          [
+            100
+          ],
+          150,
+          [
+            [
+              "weapons",
+              3,
+              "ATM Auto Plasma Rifle [Set 1]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.2R4Q3lXd4PRiq7VV": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.range": [
+          [
+            0
+          ],
+          5,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.2bdGNq7ydpJZoFLk": {
+      "type": "npc",
+      "fields": {
+        "skills.sneak.modifier": [
+          [
+            10
+          ],
+          5,
+          []
+        ]
+      }
+    },
+    "bestiary.2yMVUF1XQIiKgxjS": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.b": [
+          [
+            5
+          ],
+          4,
+          [
+            [
+              "weapons",
+              1,
+              "Assault SMG"
+            ]
+          ]
+        ],
+        "weapons.1.s": [
+          [
+            4
+          ],
+          2,
+          [
+            [
+              "weapons",
+              1,
+              "Assault SMG"
+            ]
+          ]
+        ],
+        "weapons.1.t": [
+          [
+            5
+          ],
+          3,
+          [
+            [
+              "weapons",
+              1,
+              "Assault SMG"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.35gxZ8mIWMfcyTWQ": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.3SKvaczjYUyKyaHk": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.ac": [
+          [
+            -4
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Wight Blade"
+            ]
+          ]
+        ],
+        "weapons.1.s": [
+          [
+            3
+          ],
+          4,
+          [
+            [
+              "weapons",
+              1,
+              "Wight Blade"
+            ]
+          ]
+        ],
+        "weapons.1.t": [
+          [
+            4
+          ],
+          5,
+          [
+            [
+              "weapons",
+              1,
+              "Wight Blade"
+            ]
+          ]
+        ],
+        "weapons.4.ac": [
+          [
+            0
+          ],
+          -1,
+          [
+            [
+              "weapons",
+              4,
+              "Energy Grenade"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.3Zf3Q9stovjqJYRE": {
+      "type": "npc",
+      "fields": {
+        "secondary.ap.modifier": [
+          [
+            0
+          ],
+          1,
+          []
+        ]
+      }
+    },
+    "bestiary.3zSlfEBoLgQukp7w": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.4KrlF7yR8bZiwDyt": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.range": [
+          [
+            50
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "9mm SMG [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.4aOmbyQ6wq96lgah": {
+      "type": "npc",
+      "fields": {
+        "weapons.4.diceDamage": [
+          [
+            "1d6"
+          ],
+          "2d6",
+          [
+            [
+              "weapons",
+              4,
+              "Short Bow (Wood) [Set 3]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.4edhaBpvTe6g6xeT": {
+      "type": "npc",
+      "fields": {
+        "skills.athletics.modifier": [
+          [
+            5
+          ],
+          0,
+          []
+        ],
+        "skills.logic.modifier": [
+          [
+            -3
+          ],
+          2,
+          []
+        ]
+      }
+    },
+    "bestiary.4jJWfiIBI9DWWJSo": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.flatDamage": [
+          [
+            7
+          ],
+          6,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ],
+        "weapons.1.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.1.diceDamage": [
+          [
+            "2d8"
+          ],
+          "3d8",
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.1.dt": [
+          [
+            0
+          ],
+          -5,
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.2.range": [
+          [
+            100
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.s": [
+          [
+            3
+          ],
+          4,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.t": [
+          [
+            4
+          ],
+          5,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.3.ac": [
+          [
+            -2
+          ],
+          -4,
+          [
+            [
+              "weapons",
+              3,
+              "Infantry Rifle [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.3.dt": [
+          [
+            0
+          ],
+          -5,
+          [
+            [
+              "weapons",
+              3,
+              "Infantry Rifle [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.4kgnv5HjnZBuTsBg": {
+      "type": "npc",
+      "fields": {
+        "secondary.wp.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "weapons.2.ac": [
+          [
+            -6
+          ],
+          -4,
+          [
+            [
+              "weapons",
+              2,
+              "Rapier (Left, Attached)"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.5u41YRXAui0R3GYz": {
+      "type": "npc",
+      "fields": {
+        "secondary.wp.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ]
+      }
+    },
+    "bestiary.6DDatMxsTBYGT0Bk": {
+      "type": "npc",
+      "fields": {
+        "health.hpMax": [
+          [
+            40
+          ],
+          240,
+          []
+        ],
+        "weapons.3.ac": [
+          [
+            0
+          ],
+          -4,
+          [
+            [
+              "weapons",
+              3,
+              "Frag Grenade"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.6cWAYUp63XiRJycL": {
+      "type": "npc",
+      "fields": {
+        "secondary.st.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "secondary.wp.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "weapons.3.b": [
+          [
+            6
+          ],
+          5,
+          [
+            [
+              "weapons",
+              3,
+              "ATM Auto Plasma Rifle [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.3.range": [
+          [
+            100
+          ],
+          150,
+          [
+            [
+              "weapons",
+              3,
+              "ATM Auto Plasma Rifle [Set 1]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.6kvxUw73BSDUPuBe": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.flatDamage": [
+          [
+            7
+          ],
+          6,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ],
+        "weapons.1.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.1.diceDamage": [
+          [
+            "2d8"
+          ],
+          "3d8",
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.1.dt": [
+          [
+            0
+          ],
+          -5,
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.2.range": [
+          [
+            100
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.s": [
+          [
+            3
+          ],
+          4,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.t": [
+          [
+            4
+          ],
+          5,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.3.ac": [
+          [
+            -2
+          ],
+          -4,
+          [
+            [
+              "weapons",
+              3,
+              "Infantry Rifle [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.3.dt": [
+          [
+            0
+          ],
+          -5,
+          [
+            [
+              "weapons",
+              3,
+              "Infantry Rifle [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.6ocj5yna30SDGaHV": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.6rRF3XKKbcp0eoDJ": {
+      "type": "npc",
+      "fields": {
+        "secondary.ap.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ]
+      }
+    },
+    "bestiary.6rZUVgmTtZao2Oia": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.diceDamage": [
+          [
+            "12d8"
+          ],
+          "2d8",
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.7BpkY0pQd0PMCYSf": {
+      "type": "npc",
+      "fields": {
+        "skills.engineer.modifier": [
+          [
+            5
+          ],
+          15,
+          []
+        ],
+        "weapons.1.s": [
+          [
+            4
+          ],
+          3,
+          [
+            [
+              "weapons",
+              1,
+              "Chainsaw [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.1.t": [
+          [
+            5
+          ],
+          4,
+          [
+            [
+              "weapons",
+              1,
+              "Chainsaw [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.4.flatDamage": [
+          [
+            32
+          ],
+          37,
+          [
+            [
+              "weapons",
+              4,
+              "Mace Glove [Set 4]"
+            ]
+          ]
+        ],
+        "weapons.5.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              5,
+              "Pipe Bomb [Set 4]"
+            ]
+          ]
+        ],
+        "weapons.5.dt": [
+          [
+            -5
+          ],
+          -10,
+          [
+            [
+              "weapons",
+              5,
+              "Pipe Bomb [Set 4]"
+            ]
+          ]
+        ],
+        "weapons.5.range": [
+          [
+            85
+          ],
+          65,
+          [
+            [
+              "weapons",
+              5,
+              "Pipe Bomb [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.7OJVz49dARwcCj8v": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.range": [
+          [
+            50
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "9mm SMG [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.7OrdKmnG2CfeXml0": {
+      "type": "npc",
+      "fields": {
+        "skills.intimidation.modifier": [
+          [
+            5
+          ],
+          10,
+          []
+        ]
+      }
+    },
+    "bestiary.8TJHQR4B2IZGo39w": {
+      "type": "npc",
+      "fields": {
+        "skills.unarmed.modifier": [
+          [
+            0
+          ],
+          15,
+          []
+        ]
+      }
+    },
+    "bestiary.8lzA66C1EaUVroiM": {
+      "type": "npc",
+      "fields": {
+        "secondary.wp.modifier": [
+          [
+            8
+          ],
+          6,
+          []
+        ],
+        "weapons.1.range": [
+          [
+            10
+          ],
+          5,
+          [
+            [
+              "weapons",
+              1,
+              "Sledge Hammer"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.9C3cqYxWvMRruVkQ": {
+      "type": "npc",
+      "fields": {
+        "details.size": [
+          [
+            "Medium"
+          ],
+          "Large",
+          []
+        ],
+        "health.trMax": [
+          [
+            0
+          ],
+          4,
+          []
+        ],
+        "skills.lightGuns.modifier": [
+          [
+            20
+          ],
+          15,
+          []
+        ],
+        "skills.perception.modifier": [
+          [
+            6
+          ],
+          4,
+          []
+        ],
+        "weapons.2.b": [
+          [
+            5
+          ],
+          3,
+          [
+            [
+              "weapons",
+              2,
+              "Auto Shotgun [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.2.s": [
+          [
+            4
+          ],
+          3,
+          [
+            [
+              "weapons",
+              2,
+              "Auto Shotgun [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.2.t": [
+          [
+            5
+          ],
+          4,
+          [
+            [
+              "weapons",
+              2,
+              "Auto Shotgun [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.9N02Le2s64Frrd1c": {
+      "type": "npc",
+      "fields": {
+        "immunities": [
+          [
+            ""
+          ],
+          "Gas",
+          []
+        ],
+        "secondary.st.modifier": [
+          [
+            6
+          ],
+          4,
+          []
+        ],
+        "weapons.1.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Combat Knife"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.ADKDnq08vTBihpcz": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.skill": [
+          [
+            "lightGuns"
+          ],
+          "unarmed",
+          [
+            [
+              "weapons",
+              2,
+              "Infantry Rifle [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.3.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              3,
+              "Army Sniper Rifle [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.3.dt": [
+          [
+            -15
+          ],
+          -20,
+          [
+            [
+              "weapons",
+              3,
+              "Army Sniper Rifle [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.3.skill": [
+          [
+            "lightGuns"
+          ],
+          "unarmed",
+          [
+            [
+              "weapons",
+              3,
+              "Army Sniper Rifle [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.APAKArvz8KfV0tO2": {
+      "type": "npc",
+      "fields": {
+        "skills.blacksmith.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.chemistry.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.gunsmith.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "weapons.2.range": [
+          [
+            50
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "9mm SMG [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.ASAxWPjWXGCul0ak": {
+      "type": "npc",
+      "fields": {
+        "secondary.de.modifier": [
+          [
+            0
+          ],
+          2,
+          []
+        ],
+        "weapons.0.range": [
+          [
+            0
+          ],
+          5,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.AWhYw1CYGHxqD4s4": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.BDvVws655RADMe9V": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.b": [
+          [
+            5
+          ],
+          4,
+          [
+            [
+              "weapons",
+              1,
+              "Assault SMG"
+            ]
+          ]
+        ],
+        "weapons.1.s": [
+          [
+            4
+          ],
+          2,
+          [
+            [
+              "weapons",
+              1,
+              "Assault SMG"
+            ]
+          ]
+        ],
+        "weapons.1.t": [
+          [
+            5
+          ],
+          3,
+          [
+            [
+              "weapons",
+              1,
+              "Assault SMG"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.BPv81chtYXv1VuXH": {
+      "type": "npc",
+      "fields": {
+        "secondary.de.modifier": [
+          [
+            6
+          ],
+          4,
+          []
+        ]
+      }
+    },
+    "bestiary.Bg8bukZsafHRCQuS": {
+      "type": "npc",
+      "fields": {
+        "health.hpMax": [
+          [
+            0
+          ],
+          200,
+          []
+        ],
+        "secondary.st.modifier": [
+          [
+            6
+          ],
+          4,
+          []
+        ],
+        "weapons.1.dt": [
+          [
+            -10
+          ],
+          -15,
+          [
+            [
+              "weapons",
+              1,
+              "Bowie Knife"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.BsU58JFyFHZV5Zje": {
+      "type": "npc",
+      "fields": {
+        "secondary.st.modifier": [
+          [
+            8
+          ],
+          6,
+          []
+        ],
+        "weapons.5.range": [
+          [
+            150
+          ],
+          225,
+          [
+            [
+              "weapons",
+              5,
+              "ZAP Laser Sniper Rifle [Set 3]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.Btrjyf2La4uota1z": {
+      "type": "npc",
+      "fields": {
+        "secondary.ap.modifier": [
+          [
+            -1
+          ],
+          0,
+          []
+        ],
+        "secondary.de.modifier": [
+          [
+            1
+          ],
+          2,
+          []
+        ],
+        "secondary.sq.modifier": [
+          [
+            2
+          ],
+          4,
+          []
+        ],
+        "secondary.st.modifier": [
+          [
+            2
+          ],
+          4,
+          []
+        ],
+        "secondary.wp.modifier": [
+          [
+            2
+          ],
+          4,
+          []
+        ]
+      }
+    },
+    "bestiary.CJIoZLTkutI3lajR": {
+      "type": "npc",
+      "fields": {
+        "secondary.ap.modifier": [
+          [
+            0
+          ],
+          1,
+          []
+        ],
+        "skills.chance.modifier": [
+          [
+            -15
+          ],
+          0,
+          []
+        ]
+      }
+    },
+    "bestiary.COvw1hyWyHqW1eA8": {
+      "type": "npc",
+      "fields": {
+        "immunities": [
+          [
+            ""
+          ],
+          "Radiation",
+          []
+        ],
+        "secondary.ap.modifier": [
+          [
+            0
+          ],
+          1,
+          []
+        ],
+        "secondary.de.modifier": [
+          [
+            0
+          ],
+          2,
+          []
+        ],
+        "secondary.sq.modifier": [
+          [
+            0
+          ],
+          4,
+          []
+        ],
+        "secondary.st.modifier": [
+          [
+            0
+          ],
+          4,
+          []
+        ],
+        "secondary.wp.modifier": [
+          [
+            0
+          ],
+          4,
+          []
+        ]
+      }
+    },
+    "bestiary.CaLj47p1f5ZSlXs3": {
+      "type": "npc",
+      "fields": {
+        "details.level": [
+          [
+            3
+          ],
+          2,
+          []
+        ],
+        "secondary.cc.failureModifier": [
+          [
+            0
+          ],
+          -1,
+          []
+        ]
+      }
+    },
+    "bestiary.CaZ50R8kP9NR2LhL": {
+      "type": "npc",
+      "fields": {
+        "secondary.st.modifier": [
+          [
+            8
+          ],
+          6,
+          []
+        ],
+        "weapons.5.range": [
+          [
+            150
+          ],
+          225,
+          [
+            [
+              "weapons",
+              5,
+              "ZAP Laser Sniper Rifle [Set 3]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.Cbgug4KZt1fJk94A": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.Chy68osDK9dE9XUo": {
+      "type": "npc",
+      "fields": {
+        "secondary.wp.modifier": [
+          [
+            2
+          ],
+          0,
+          []
+        ]
+      }
+    },
+    "bestiary.D2igZkcGudSUl5Dz": {
+      "type": "npc",
+      "fields": {
+        "immunities": [
+          [
+            ""
+          ],
+          "Gas",
+          []
+        ],
+        "secondary.st.modifier": [
+          [
+            6
+          ],
+          4,
+          []
+        ],
+        "weapons.1.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Combat Knife"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.DRtyInp7KWkXwqWM": {
+      "type": "npc",
+      "fields": {
+        "health.trMax": [
+          [
+            0
+          ],
+          4,
+          []
+        ],
+        "skills.intimidation.modifier": [
+          [
+            0
+          ],
+          10,
+          []
+        ]
+      }
+    },
+    "bestiary.DXpWrqUPfhwAYrhO": {
+      "type": "npc",
+      "fields": {
+        "secondary.de.modifier": [
+          [
+            3
+          ],
+          1,
+          []
+        ],
+        "skills.perception.modifier": [
+          [
+            20
+          ],
+          10,
+          []
+        ],
+        "weapons.2.b": [
+          [
+            5
+          ],
+          6,
+          [
+            [
+              "weapons",
+              2,
+              "Chinese Assault Rifle [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.range": [
+          [
+            100
+          ],
+          150,
+          [
+            [
+              "weapons",
+              2,
+              "Chinese Assault Rifle [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.s": [
+          [
+            3
+          ],
+          4,
+          [
+            [
+              "weapons",
+              2,
+              "Chinese Assault Rifle [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.t": [
+          [
+            4
+          ],
+          5,
+          [
+            [
+              "weapons",
+              2,
+              "Chinese Assault Rifle [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.5.range": [
+          [
+            80
+          ],
+          50,
+          [
+            [
+              "weapons",
+              5,
+              "Euro Shotgun [Set 3]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.DukqELaV3Ysz1BI3": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.flatDamage": [
+          [
+            4
+          ],
+          9,
+          [
+            [
+              "weapons",
+              1,
+              "Switchblade"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.ERCBWHrDOXth1X0n": {
+      "type": "npc",
+      "fields": {
+        "weapons.3.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              3,
+              "Agent Pistol (Right Hand) [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.3.dt": [
+          [
+            -8
+          ],
+          -13,
+          [
+            [
+              "weapons",
+              3,
+              "Agent Pistol (Right Hand) [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.4.range": [
+          [
+            200
+          ],
+          100,
+          [
+            [
+              "weapons",
+              4,
+              "Euro Carbine [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.Es3qRaD42AtFytxc": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.range": [
+          [
+            50
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "9mm SMG [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.FYmxm1rCSqO5JsHo": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.flatDamage": [
+          [
+            10
+          ],
+          11,
+          [
+            [
+              "weapons",
+              1,
+              "Hatchet"
+            ]
+          ]
+        ],
+        "weapons.2.b": [
+          [
+            5
+          ],
+          3,
+          [
+            [
+              "weapons",
+              2,
+              ".44 Revolver [Set 1]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.G05BkvlxspJd9Dta": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.range": [
+          [
+            50
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "9mm SMG [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.G7aZTOVAJbXdtl0o": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.G9z5fSZQIY9aEmY5": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.diceDamage": [
+          [
+            "5d4"
+          ],
+          "4d4",
+          [
+            [
+              "weapons",
+              2,
+              "ZAP Recharger Pistol"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.GDGvljDteemhXy8p": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.range": [
+          [
+            5
+          ],
+          10,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.GzRwnxQCVLSetGrd": {
+      "type": "npc",
+      "fields": {
+        "secondary.st.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "skills.pilot.modifier": [
+          [
+            0
+          ],
+          15,
+          []
+        ],
+        "weapons.1.flatDamage": [
+          [
+            12
+          ],
+          11,
+          [
+            [
+              "weapons",
+              1,
+              "Bowie Knife"
+            ]
+          ]
+        ],
+        "weapons.3.range": [
+          [
+            100
+          ],
+          150,
+          [
+            [
+              "weapons",
+              3,
+              "ATM Auto Plasma Rifle [Set 1]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.H1nYf3LjO3hdKxC1": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.HL5tObMBzzG8O3RU": {
+      "type": "npc",
+      "fields": {
+        "weapons.4.diceDamage": [
+          [
+            "5d4"
+          ],
+          "4d4",
+          [
+            [
+              "weapons",
+              4,
+              "ZAP Recharger Pistol"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.Hh23KaRNqZl0VsO2": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.HwSEyZqc2LGQ1ZNK": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.range": [
+          [
+            50
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "9mm SMG [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.IkIoAEm3dv0FUZEW": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.flatDamage": [
+          [
+            7
+          ],
+          6,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ],
+        "weapons.1.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.1.diceDamage": [
+          [
+            "2d8"
+          ],
+          "3d8",
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.1.dt": [
+          [
+            0
+          ],
+          -5,
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.2.range": [
+          [
+            100
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.s": [
+          [
+            3
+          ],
+          4,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.t": [
+          [
+            4
+          ],
+          5,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.3.ac": [
+          [
+            -2
+          ],
+          -4,
+          [
+            [
+              "weapons",
+              3,
+              "Infantry Rifle [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.3.dt": [
+          [
+            0
+          ],
+          -5,
+          [
+            [
+              "weapons",
+              3,
+              "Infantry Rifle [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.IkVn8qloZANHQfmf": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.flatDamage": [
+          [
+            7
+          ],
+          6,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ],
+        "weapons.1.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.1.diceDamage": [
+          [
+            "2d8"
+          ],
+          "3d8",
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.1.dt": [
+          [
+            0
+          ],
+          -5,
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.2.range": [
+          [
+            100
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.s": [
+          [
+            3
+          ],
+          4,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.t": [
+          [
+            4
+          ],
+          5,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.3.ac": [
+          [
+            -2
+          ],
+          -4,
+          [
+            [
+              "weapons",
+              3,
+              "Infantry Rifle [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.3.dt": [
+          [
+            0
+          ],
+          -5,
+          [
+            [
+              "weapons",
+              3,
+              "Infantry Rifle [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.J1Rke2YIa7elitmb": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.range": [
+          [
+            50
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "9mm SMG [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.J3w3U51e4d3gBYre": {
+      "type": "npc",
+      "fields": {
+        "skills.athletics.modifier": [
+          [
+            5
+          ],
+          0,
+          []
+        ],
+        "skills.logic.modifier": [
+          [
+            -3
+          ],
+          2,
+          []
+        ]
+      }
+    },
+    "bestiary.J8VoIsfiwkTiodPy": {
+      "type": "npc",
+      "fields": {
+        "immunities": [
+          [
+            ""
+          ],
+          "Gas",
+          []
+        ],
+        "secondary.st.modifier": [
+          [
+            6
+          ],
+          4,
+          []
+        ],
+        "weapons.1.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Combat Knife"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.JLms51Px1Z0xYgGW": {
+      "type": "npc",
+      "fields": {
+        "weapons.4.b": [
+          [
+            4
+          ],
+          3,
+          [
+            [
+              "weapons",
+              4,
+              "Defender Pistol [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.4.s": [
+          [
+            3
+          ],
+          2,
+          [
+            [
+              "weapons",
+              4,
+              "Defender Pistol [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.4.t": [
+          [
+            4
+          ],
+          3,
+          [
+            [
+              "weapons",
+              4,
+              "Defender Pistol [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.JRjeFyHT90PaKTWP": {
+      "type": "npc",
+      "fields": {
+        "skills.perception.modifier": [
+          [
+            20
+          ],
+          10,
+          []
+        ],
+        "weapons.2.b": [
+          [
+            5
+          ],
+          6,
+          [
+            [
+              "weapons",
+              2,
+              "Chinese Assault Rifle [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.range": [
+          [
+            100
+          ],
+          150,
+          [
+            [
+              "weapons",
+              2,
+              "Chinese Assault Rifle [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.s": [
+          [
+            3
+          ],
+          4,
+          [
+            [
+              "weapons",
+              2,
+              "Chinese Assault Rifle [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.t": [
+          [
+            4
+          ],
+          5,
+          [
+            [
+              "weapons",
+              2,
+              "Chinese Assault Rifle [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.5.range": [
+          [
+            80
+          ],
+          50,
+          [
+            [
+              "weapons",
+              5,
+              "Euro Shotgun [Set 3]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.JkozVcuzplpeP3hO": {
+      "type": "npc",
+      "fields": {
+        "secondary.st.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "secondary.wp.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "skills.engineer.modifier": [
+          [
+            13
+          ],
+          15,
+          []
+        ],
+        "weapons.3.b": [
+          [
+            6
+          ],
+          5,
+          [
+            [
+              "weapons",
+              3,
+              "ATM Auto Plasma Rifle [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.3.range": [
+          [
+            100
+          ],
+          150,
+          [
+            [
+              "weapons",
+              3,
+              "ATM Auto Plasma Rifle [Set 1]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.JuggmvrScLpBSROE": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.range": [
+          [
+            50
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "9mm SMG [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.K8UgI8MmJsTaFDKW": {
+      "type": "npc",
+      "fields": {
+        "secondary.st.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "skills.pilot.modifier": [
+          [
+            0
+          ],
+          15,
+          []
+        ],
+        "weapons.1.flatDamage": [
+          [
+            12
+          ],
+          11,
+          [
+            [
+              "weapons",
+              1,
+              "Bowie Knife"
+            ]
+          ]
+        ],
+        "weapons.3.range": [
+          [
+            100
+          ],
+          150,
+          [
+            [
+              "weapons",
+              3,
+              "ATM Auto Plasma Rifle [Set 1]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.KGW377SiUcDX6Rad": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.KOfCCd29uXhSfAOn": {
+      "type": "npc",
+      "fields": {
+        "health.hpMax": [
+          [
+            0
+          ],
+          200,
+          []
+        ],
+        "secondary.st.modifier": [
+          [
+            6
+          ],
+          4,
+          []
+        ],
+        "weapons.1.dt": [
+          [
+            -10
+          ],
+          -15,
+          [
+            [
+              "weapons",
+              1,
+              "Bowie Knife"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.L7ib0SsA2KDKOY1H": {
+      "type": "npc",
+      "fields": {
+        "secondary.de.modifier": [
+          [
+            1
+          ],
+          3,
+          []
+        ]
+      }
+    },
+    "bestiary.L8pBpvPtS6g3jkbq": {
+      "type": "npc",
+      "fields": {
+        "secondary.st.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "skills.pilot.modifier": [
+          [
+            0
+          ],
+          15,
+          []
+        ],
+        "weapons.1.flatDamage": [
+          [
+            12
+          ],
+          11,
+          [
+            [
+              "weapons",
+              1,
+              "Bowie Knife"
+            ]
+          ]
+        ],
+        "weapons.3.range": [
+          [
+            100
+          ],
+          150,
+          [
+            [
+              "weapons",
+              3,
+              "ATM Auto Plasma Rifle [Set 1]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.LXKdzG9jPiweGB3V": {
+      "type": "npc",
+      "fields": {
+        "immunities": [
+          [
+            ""
+          ],
+          "Gas",
+          []
+        ],
+        "secondary.st.modifier": [
+          [
+            6
+          ],
+          4,
+          []
+        ],
+        "skills.pilot.modifier": [
+          [
+            15
+          ],
+          20,
+          []
+        ],
+        "weapons.1.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Combat Knife"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.MUD6AgL9GMCgPGv2": {
+      "type": "npc",
+      "fields": {
+        "primary.apl.base": [
+          [
+            3
+          ],
+          5,
+          []
+        ],
+        "secondary.wp.modifier": [
+          [
+            2
+          ],
+          0,
+          []
+        ]
+      }
+    },
+    "bestiary.MziwOM3GddKbFafV": {
+      "type": "npc",
+      "fields": {
+        "health.trMax": [
+          [
+            0
+          ],
+          3,
+          []
+        ],
+        "skills.animalHandling.modifier": [
+          [
+            15
+          ],
+          0,
+          []
+        ],
+        "skills.blacksmith.modifier": [
+          [
+            15
+          ],
+          0,
+          []
+        ],
+        "skills.chemistry.modifier": [
+          [
+            15
+          ],
+          0,
+          []
+        ],
+        "skills.electronics.modifier": [
+          [
+            15
+          ],
+          0,
+          []
+        ],
+        "skills.engineer.modifier": [
+          [
+            15
+          ],
+          0,
+          []
+        ],
+        "skills.gunsmith.modifier": [
+          [
+            15
+          ],
+          0,
+          []
+        ],
+        "skills.medicine.modifier": [
+          [
+            0
+          ],
+          15,
+          []
+        ],
+        "skills.pilot.modifier": [
+          [
+            15
+          ],
+          0,
+          []
+        ]
+      }
+    },
+    "bestiary.N6kIalrBsVUqCbS1": {
+      "type": "npc",
+      "fields": {
+        "secondary.st.modifier": [
+          [
+            6
+          ],
+          4,
+          []
+        ],
+        "weapons.1.dt": [
+          [
+            -10
+          ],
+          -15,
+          [
+            [
+              "weapons",
+              1,
+              "Bowie Knife"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.NLfe2V5Pj8yWuWKo": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.NO2pQRSm6SIVDtly": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.b": [
+          [
+            5
+          ],
+          4,
+          [
+            [
+              "weapons",
+              1,
+              "Assault SMG"
+            ]
+          ]
+        ],
+        "weapons.1.s": [
+          [
+            4
+          ],
+          2,
+          [
+            [
+              "weapons",
+              1,
+              "Assault SMG"
+            ]
+          ]
+        ],
+        "weapons.1.t": [
+          [
+            5
+          ],
+          3,
+          [
+            [
+              "weapons",
+              1,
+              "Assault SMG"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.NOuKdMV29Ga5e1WH": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              2,
+              "Golf Driver [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.dt": [
+          [
+            0
+          ],
+          -5,
+          [
+            [
+              "weapons",
+              2,
+              "Golf Driver [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.3.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              3,
+              "Dynamite [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.3.dt": [
+          [
+            -5
+          ],
+          -10,
+          [
+            [
+              "weapons",
+              3,
+              "Dynamite [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.5.b": [
+          [
+            5
+          ],
+          6,
+          [
+            [
+              "weapons",
+              5,
+              "Chinese Assault Rifle [Set 3]"
+            ]
+          ]
+        ],
+        "weapons.5.s": [
+          [
+            3
+          ],
+          4,
+          [
+            [
+              "weapons",
+              5,
+              "Chinese Assault Rifle [Set 3]"
+            ]
+          ]
+        ],
+        "weapons.5.t": [
+          [
+            4
+          ],
+          5,
+          [
+            [
+              "weapons",
+              5,
+              "Chinese Assault Rifle [Set 3]"
+            ]
+          ]
+        ],
+        "weapons.6.range": [
+          [
+            80
+          ],
+          50,
+          [
+            [
+              "weapons",
+              6,
+              "Euro Shotgun [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.NQWNVUFoHY78hdYu": {
+      "type": "npc",
+      "fields": {
+        "skills.perception.modifier": [
+          [
+            5
+          ],
+          15,
+          []
+        ],
+        "weapons.1.s": [
+          [
+            5
+          ],
+          4,
+          [
+            [
+              "weapons",
+              1,
+              "Titan's Club"
+            ]
+          ]
+        ],
+        "weapons.1.t": [
+          [
+            6
+          ],
+          5,
+          [
+            [
+              "weapons",
+              1,
+              "Titan's Club"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.NYF4rQI8DrNjKM4x": {
+      "type": "npc",
+      "fields": {
+        "health.trMax": [
+          [
+            0
+          ],
+          3,
+          []
+        ],
+        "secondary.st.modifier": [
+          [
+            9
+          ],
+          7,
+          []
+        ],
+        "weapons.1.flatDamage": [
+          [
+            10
+          ],
+          9,
+          [
+            [
+              "weapons",
+              1,
+              "Crowbar"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.NmA91xgA6319F71x": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.flatDamage": [
+          [
+            7
+          ],
+          6,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ],
+        "weapons.1.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.1.diceDamage": [
+          [
+            "2d8"
+          ],
+          "3d8",
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.1.dt": [
+          [
+            0
+          ],
+          -5,
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.2.range": [
+          [
+            100
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.s": [
+          [
+            3
+          ],
+          4,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.t": [
+          [
+            4
+          ],
+          5,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.3.ac": [
+          [
+            -2
+          ],
+          -4,
+          [
+            [
+              "weapons",
+              3,
+              "Infantry Rifle [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.3.dt": [
+          [
+            0
+          ],
+          -5,
+          [
+            [
+              "weapons",
+              3,
+              "Infantry Rifle [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.OCqsacaKKtdqIVuS": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.damageType": [
+          [
+            ""
+          ],
+          "Normal",
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ],
+        "weapons.0.diceDamage": [
+          [
+            ""
+          ],
+          "1d6",
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ],
+        "weapons.0.flatDamage": [
+          [
+            0
+          ],
+          1,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ],
+        "weapons.0.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "unarmed",
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.ODyBYua484ET7JMo": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.OcEU4Af1covxQVZw": {
+      "type": "npc",
+      "fields": {
+        "secondary.ap.modifier": [
+          [
+            2
+          ],
+          3,
+          []
+        ]
+      }
+    },
+    "bestiary.Oy2tYbEtqolxrOqE": {
+      "type": "npc",
+      "fields": {
+        "primary.apl.base": [
+          [
+            1
+          ],
+          5,
+          []
+        ],
+        "primary.lck.base": [
+          [
+            7
+          ],
+          10,
+          []
+        ],
+        "primary.mgt.base": [
+          [
+            7
+          ],
+          5,
+          []
+        ],
+        "primary.obs.base": [
+          [
+            5
+          ],
+          7,
+          []
+        ],
+        "primary.und.base": [
+          [
+            1
+          ],
+          6,
+          []
+        ],
+        "secondary.de.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "secondary.wp.modifier": [
+          [
+            13
+          ],
+          4,
+          []
+        ],
+        "skills.athletics.modifier": [
+          [
+            1
+          ],
+          5,
+          []
+        ],
+        "skills.logic.modifier": [
+          [
+            13
+          ],
+          3,
+          []
+        ],
+        "skills.perception.modifier": [
+          [
+            0
+          ],
+          -4,
+          []
+        ],
+        "weapons.0.diceDamage": [
+          [
+            "12d8"
+          ],
+          "3d8",
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.PG1I5lc3jOqGrHAy": {
+      "type": "npc",
+      "fields": {
+        "secondary.de.modifier": [
+          [
+            3
+          ],
+          1,
+          []
+        ],
+        "secondary.st.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "weapons.1.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Battle Axe"
+            ]
+          ]
+        ],
+        "weapons.1.dt": [
+          [
+            0
+          ],
+          -5,
+          [
+            [
+              "weapons",
+              1,
+              "Battle Axe"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.PG1feqT7J47Gyxo2": {
+      "type": "npc",
+      "fields": {
+        "secondary.de.modifier": [
+          [
+            3
+          ],
+          1,
+          []
+        ],
+        "weapons.1.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Tomahawk"
+            ]
+          ]
+        ],
+        "weapons.1.dt": [
+          [
+            0
+          ],
+          -5,
+          [
+            [
+              "weapons",
+              1,
+              "Tomahawk"
+            ]
+          ]
+        ],
+        "weapons.4.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              4,
+              "Legion Pistol [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.4.dt": [
+          [
+            -8
+          ],
+          -13,
+          [
+            [
+              "weapons",
+              4,
+              "Legion Pistol [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.PKsdC5NXLXNBiP1d": {
+      "type": "npc",
+      "fields": {
+        "skills.perception.modifier": [
+          [
+            20
+          ],
+          10,
+          []
+        ],
+        "weapons.2.b": [
+          [
+            5
+          ],
+          6,
+          [
+            [
+              "weapons",
+              2,
+              "Chinese Assault Rifle [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.range": [
+          [
+            100
+          ],
+          150,
+          [
+            [
+              "weapons",
+              2,
+              "Chinese Assault Rifle [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.s": [
+          [
+            3
+          ],
+          4,
+          [
+            [
+              "weapons",
+              2,
+              "Chinese Assault Rifle [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.t": [
+          [
+            4
+          ],
+          5,
+          [
+            [
+              "weapons",
+              2,
+              "Chinese Assault Rifle [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.5.range": [
+          [
+            80
+          ],
+          50,
+          [
+            [
+              "weapons",
+              5,
+              "Euro Shotgun [Set 3]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.Phw7numgjR1IPNMC": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              2,
+              "Golf Driver [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.dt": [
+          [
+            0
+          ],
+          -5,
+          [
+            [
+              "weapons",
+              2,
+              "Golf Driver [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.3.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              3,
+              "Dynamite [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.3.dt": [
+          [
+            -5
+          ],
+          -10,
+          [
+            [
+              "weapons",
+              3,
+              "Dynamite [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.5.b": [
+          [
+            5
+          ],
+          6,
+          [
+            [
+              "weapons",
+              5,
+              "Chinese Assault Rifle [Set 3]"
+            ]
+          ]
+        ],
+        "weapons.5.s": [
+          [
+            3
+          ],
+          4,
+          [
+            [
+              "weapons",
+              5,
+              "Chinese Assault Rifle [Set 3]"
+            ]
+          ]
+        ],
+        "weapons.5.t": [
+          [
+            4
+          ],
+          5,
+          [
+            [
+              "weapons",
+              5,
+              "Chinese Assault Rifle [Set 3]"
+            ]
+          ]
+        ],
+        "weapons.6.range": [
+          [
+            80
+          ],
+          50,
+          [
+            [
+              "weapons",
+              6,
+              "Euro Shotgun [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.PmzLAGKRWGPcpOa6": {
+      "type": "npc",
+      "fields": {
+        "secondary.wp.modifier": [
+          [
+            4
+          ],
+          3,
+          []
+        ],
+        "skills.survival.modifier": [
+          [
+            0
+          ],
+          20,
+          []
+        ]
+      }
+    },
+    "bestiary.QAdTAjQzwEpzWxSn": {
+      "type": "npc",
+      "fields": {
+        "immunities": [
+          [
+            ""
+          ],
+          "Radiation",
+          []
+        ]
+      }
+    },
+    "bestiary.QGekayNm0wGieo8a": {
+      "type": "npc",
+      "fields": {
+        "secondary.wp.modifier": [
+          [
+            8
+          ],
+          6,
+          []
+        ],
+        "weapons.1.range": [
+          [
+            10
+          ],
+          5,
+          [
+            [
+              "weapons",
+              1,
+              "Sledge Hammer"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.QX61x8Bb6lUHtUVC": {
+      "type": "npc",
+      "fields": {
+        "secondary.st.modifier": [
+          [
+            8
+          ],
+          6,
+          []
+        ],
+        "weapons.5.range": [
+          [
+            150
+          ],
+          225,
+          [
+            [
+              "weapons",
+              5,
+              "ZAP Laser Sniper Rifle [Set 3]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.QsEYdgpNAEWgRUBC": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.range": [
+          [
+            50
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "9mm SMG [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.Qz3JFuY7un2Ow2xa": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.RRj24FkqpOa58OHx": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.flatDamage": [
+          [
+            4
+          ],
+          9,
+          [
+            [
+              "weapons",
+              1,
+              "Switchblade"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.RT2djCQmJzVfa1r2": {
+      "type": "npc",
+      "fields": {
+        "health.trMax": [
+          [
+            0
+          ],
+          4,
+          []
+        ],
+        "skills.intimidation.modifier": [
+          [
+            0
+          ],
+          10,
+          []
+        ]
+      }
+    },
+    "bestiary.RXDEoEfbvrSRhEdY": {
+      "type": "npc",
+      "fields": {
+        "skills.sneak.modifier": [
+          [
+            20
+          ],
+          15,
+          []
+        ]
+      }
+    },
+    "bestiary.Sa44TsfX5KAUxQTP": {
+      "type": "npc",
+      "fields": {
+        "health.trMax": [
+          [
+            0
+          ],
+          4,
+          []
+        ],
+        "skills.intimidation.modifier": [
+          [
+            0
+          ],
+          10,
+          []
+        ],
+        "skills.lightGuns.modifier": [
+          [
+            13
+          ],
+          15,
+          []
+        ]
+      }
+    },
+    "bestiary.SthcIFdQ6hnCRZQu": {
+      "type": "npc",
+      "fields": {
+        "skills.blacksmith.modifier": [
+          [
+            10
+          ],
+          0,
+          []
+        ],
+        "skills.chemistry.modifier": [
+          [
+            10
+          ],
+          0,
+          []
+        ],
+        "skills.gunsmith.modifier": [
+          [
+            10
+          ],
+          0,
+          []
+        ],
+        "weapons.4.diceDamage": [
+          [
+            "1d6"
+          ],
+          "2d6",
+          [
+            [
+              "weapons",
+              4,
+              "Short Bow (Wood) [Set 3]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.TVasjN9WHwuVZcuk": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Combat Knife"
+            ]
+          ]
+        ],
+        "weapons.1.dt": [
+          [
+            -5
+          ],
+          -10,
+          [
+            [
+              "weapons",
+              1,
+              "Combat Knife"
+            ]
+          ]
+        ],
+        "weapons.5.diceDamage": [
+          [
+            "3d6"
+          ],
+          "4d6",
+          [
+            [
+              "weapons",
+              5,
+              "Army Sniper Rifle [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.5.range": [
+          [
+            400
+          ],
+          600,
+          [
+            [
+              "weapons",
+              5,
+              "Army Sniper Rifle [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.UNJVhq8NRGkZroTq": {
+      "type": "npc",
+      "fields": {
+        "secondary.de.modifier": [
+          [
+            2
+          ],
+          0,
+          []
+        ],
+        "weapons.4.b": [
+          [
+            4
+          ],
+          3,
+          [
+            [
+              "weapons",
+              4,
+              "Defender Pistol [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.4.s": [
+          [
+            3
+          ],
+          2,
+          [
+            [
+              "weapons",
+              4,
+              "Defender Pistol [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.4.t": [
+          [
+            4
+          ],
+          3,
+          [
+            [
+              "weapons",
+              4,
+              "Defender Pistol [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.UamVeXz9u3cJEWkg": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.range": [
+          [
+            50
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "9mm SMG [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.UeGUXFSH4OYOlw2F": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.flatDamage": [
+          [
+            7
+          ],
+          6,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ],
+        "weapons.1.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.1.diceDamage": [
+          [
+            "2d8"
+          ],
+          "3d8",
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.1.dt": [
+          [
+            0
+          ],
+          -5,
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.2.range": [
+          [
+            100
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.s": [
+          [
+            3
+          ],
+          4,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.t": [
+          [
+            4
+          ],
+          5,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.3.ac": [
+          [
+            -2
+          ],
+          -4,
+          [
+            [
+              "weapons",
+              3,
+              "Infantry Rifle [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.3.dt": [
+          [
+            0
+          ],
+          -5,
+          [
+            [
+              "weapons",
+              3,
+              "Infantry Rifle [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.UySxfqXTDN9eeeuP": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.b": [
+          [
+            5
+          ],
+          4,
+          [
+            [
+              "weapons",
+              1,
+              "Assault SMG"
+            ]
+          ]
+        ],
+        "weapons.1.s": [
+          [
+            4
+          ],
+          2,
+          [
+            [
+              "weapons",
+              1,
+              "Assault SMG"
+            ]
+          ]
+        ],
+        "weapons.1.t": [
+          [
+            5
+          ],
+          3,
+          [
+            [
+              "weapons",
+              1,
+              "Assault SMG"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.V19WrZkyUSvbFpDX": {
+      "type": "npc",
+      "fields": {
+        "secondary.st.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "secondary.wp.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "skills.acrobatics.modifier": [
+          [
+            1
+          ],
+          2,
+          []
+        ],
+        "skills.lore.modifier": [
+          [
+            20
+          ],
+          10,
+          []
+        ],
+        "weapons.2.b": [
+          [
+            5
+          ],
+          3,
+          [
+            [
+              "weapons",
+              2,
+              ".44 Revolver [Set 1]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.Vnxq7l7in7OtSadD": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.range": [
+          [
+            50
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "9mm SMG [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.W1aDpJAow9h8VHhx": {
+      "type": "npc",
+      "fields": {
+        "health.trMax": [
+          [
+            0
+          ],
+          3,
+          []
+        ],
+        "skills.animalHandling.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.blacksmith.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.chemistry.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.electronics.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.engineer.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.gunsmith.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.insight.modifier": [
+          [
+            15
+          ],
+          10,
+          []
+        ],
+        "skills.medicine.modifier": [
+          [
+            0
+          ],
+          20,
+          []
+        ],
+        "skills.mysticism.modifier": [
+          [
+            25
+          ],
+          20,
+          []
+        ],
+        "skills.pilot.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ]
+      }
+    },
+    "bestiary.W2j5LXmhAQnCwfTt": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.range": [
+          [
+            5
+          ],
+          15,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.WaEy9OsTiTAQt22c": {
+      "type": "npc",
+      "fields": {
+        "secondary.de.modifier": [
+          [
+            0
+          ],
+          2,
+          []
+        ]
+      }
+    },
+    "bestiary.XL3nPRAn2ObmaqGe": {
+      "type": "npc",
+      "fields": {
+        "secondary.st.modifier": [
+          [
+            8
+          ],
+          6,
+          []
+        ],
+        "weapons.5.range": [
+          [
+            150
+          ],
+          225,
+          [
+            [
+              "weapons",
+              5,
+              "ZAP Laser Sniper Rifle [Set 3]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.XNyMv9rSPZRiNSDm": {
+      "type": "npc",
+      "fields": {
+        "primary.mgt.base": [
+          [
+            4
+          ],
+          8,
+          []
+        ],
+        "primary.und.base": [
+          [
+            5
+          ],
+          4,
+          []
+        ],
+        "secondary.ap.modifier": [
+          [
+            -1
+          ],
+          0,
+          []
+        ],
+        "secondary.de.modifier": [
+          [
+            0
+          ],
+          1,
+          []
+        ],
+        "secondary.sq.modifier": [
+          [
+            0
+          ],
+          2,
+          []
+        ],
+        "secondary.st.modifier": [
+          [
+            0
+          ],
+          2,
+          []
+        ],
+        "secondary.wp.modifier": [
+          [
+            0
+          ],
+          2,
+          []
+        ],
+        "skills.athletics.modifier": [
+          [
+            12
+          ],
+          4,
+          []
+        ]
+      }
+    },
+    "bestiary.YoUUe2t4ZnJd4XHU": {
+      "type": "npc",
+      "fields": {
+        "secondary.st.modifier": [
+          [
+            8
+          ],
+          6,
+          []
+        ],
+        "secondary.tr.modifier": [
+          [
+            0
+          ],
+          -1,
+          []
+        ],
+        "weapons.3.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              3,
+              "Frag Grenade"
+            ]
+          ]
+        ],
+        "weapons.4.diceDamage": [
+          [
+            "3d8"
+          ],
+          "4d8",
+          [
+            [
+              "weapons",
+              4,
+              "B4 Laser Rifle [Set 1]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.YwQ7X7hFWRJCMFQP": {
+      "type": "npc",
+      "fields": {
+        "secondary.de.modifier": [
+          [
+            1
+          ],
+          3,
+          []
+        ]
+      }
+    },
+    "bestiary.Zk79psxa0YiJdq7k": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "lightGuns",
+          [
+            [
+              "weapons",
+              2,
+              "Warhammer [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.3.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "lightGuns",
+          [
+            [
+              "weapons",
+              3,
+              "Large Metal Shield [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.4.dt": [
+          [
+            -10
+          ],
+          -15,
+          [
+            [
+              "weapons",
+              4,
+              "ZAP Gatling Laser [Set 3]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.ZybvkTOqRUn6HVN4": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.range": [
+          [
+            5
+          ],
+          10,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.a0iZk3W31EjRgdwt": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.ac": [
+          [
+            -4
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Wight Blade"
+            ]
+          ]
+        ],
+        "weapons.1.s": [
+          [
+            3
+          ],
+          4,
+          [
+            [
+              "weapons",
+              1,
+              "Wight Blade"
+            ]
+          ]
+        ],
+        "weapons.1.t": [
+          [
+            4
+          ],
+          5,
+          [
+            [
+              "weapons",
+              1,
+              "Wight Blade"
+            ]
+          ]
+        ],
+        "weapons.4.ac": [
+          [
+            0
+          ],
+          -1,
+          [
+            [
+              "weapons",
+              4,
+              "Energy Grenade"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.a38d47E3MjKSAcDx": {
+      "type": "npc",
+      "fields": {
+        "secondary.de.modifier": [
+          [
+            17
+          ],
+          4,
+          []
+        ],
+        "weapons.0.range": [
+          [
+            5
+          ],
+          15,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.a6NSVmgZ2L3IiWuU": {
+      "type": "npc",
+      "fields": {
+        "skills.perception.modifier": [
+          [
+            0
+          ],
+          5,
+          []
+        ],
+        "skills.survival.modifier": [
+          [
+            10
+          ],
+          15,
+          []
+        ]
+      }
+    },
+    "bestiary.aI8qyu5soJ7LHdPI": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.bZA3cJ8nA12D3hyK": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.cBGxo466YJDgdmMV": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.range": [
+          [
+            5
+          ],
+          10,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.cm8nHmOsL4QMtR7Q": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.range": [
+          [
+            5
+          ],
+          15,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.d2ZQy5z2oRnyBtMT": {
+      "type": "npc",
+      "fields": {
+        "skills.blacksmith.modifier": [
+          [
+            15
+          ],
+          0,
+          []
+        ],
+        "skills.chemistry.modifier": [
+          [
+            15
+          ],
+          0,
+          []
+        ],
+        "skills.gunsmith.modifier": [
+          [
+            15
+          ],
+          0,
+          []
+        ],
+        "weapons.4.b": [
+          [
+            4
+          ],
+          3,
+          [
+            [
+              "weapons",
+              4,
+              "Defender Pistol [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.4.s": [
+          [
+            3
+          ],
+          2,
+          [
+            [
+              "weapons",
+              4,
+              "Defender Pistol [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.4.t": [
+          [
+            4
+          ],
+          3,
+          [
+            [
+              "weapons",
+              4,
+              "Defender Pistol [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.dHJncZXGh0WND60Q": {
+      "type": "npc",
+      "fields": {
+        "weapons.4.diceDamage": [
+          [
+            "1d6"
+          ],
+          "2d6",
+          [
+            [
+              "weapons",
+              4,
+              "Short Bow (Wood) [Set 3]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.dKgYjhXtsjR3KKCv": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.range": [
+          [
+            50
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "9mm SMG [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.dRrd7ALp0UHydCUd": {
+      "type": "npc",
+      "fields": {
+        "secondary.st.modifier": [
+          [
+            8
+          ],
+          6,
+          []
+        ],
+        "weapons.5.range": [
+          [
+            150
+          ],
+          225,
+          [
+            [
+              "weapons",
+              5,
+              "ZAP Laser Sniper Rifle [Set 3]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.dcLxjsiqcam4TOA3": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.range": [
+          [
+            50
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "9mm SMG [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.dg3aeJYj5RQt0LG9": {
+      "type": "npc",
+      "fields": {
+        "secondary.wp.modifier": [
+          [
+            2
+          ],
+          0,
+          []
+        ],
+        "skills.blacksmith.modifier": [
+          [
+            25
+          ],
+          0,
+          []
+        ],
+        "skills.chemistry.modifier": [
+          [
+            25
+          ],
+          0,
+          []
+        ],
+        "skills.engineer.modifier": [
+          [
+            25
+          ],
+          0,
+          []
+        ],
+        "skills.gunsmith.modifier": [
+          [
+            25
+          ],
+          0,
+          []
+        ],
+        "skills.perception.modifier": [
+          [
+            0
+          ],
+          3,
+          []
+        ],
+        "skills.sneak.modifier": [
+          [
+            0
+          ],
+          5,
+          []
+        ]
+      }
+    },
+    "bestiary.dvfuqqBn4HDwz24C": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.range": [
+          [
+            5
+          ],
+          10,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.e3Ssp8KfkQmNWUEq": {
+      "type": "npc",
+      "fields": {
+        "immunities": [
+          [
+            ""
+          ],
+          "Gas",
+          []
+        ],
+        "secondary.st.modifier": [
+          [
+            6
+          ],
+          4,
+          []
+        ],
+        "weapons.1.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Combat Knife"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.ecfRzwNiP2aSao1W": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.ac": [
+          [
+            -4
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Wight Blade"
+            ]
+          ]
+        ],
+        "weapons.1.s": [
+          [
+            3
+          ],
+          4,
+          [
+            [
+              "weapons",
+              1,
+              "Wight Blade"
+            ]
+          ]
+        ],
+        "weapons.1.t": [
+          [
+            4
+          ],
+          5,
+          [
+            [
+              "weapons",
+              1,
+              "Wight Blade"
+            ]
+          ]
+        ],
+        "weapons.4.ac": [
+          [
+            0
+          ],
+          -1,
+          [
+            [
+              "weapons",
+              4,
+              "Energy Grenade"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.fS1dwukEagEq6XzO": {
+      "type": "npc",
+      "fields": {
+        "secondary.de.modifier": [
+          [
+            3
+          ],
+          1,
+          []
+        ],
+        "secondary.st.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "weapons.1.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Battle Axe"
+            ]
+          ]
+        ],
+        "weapons.1.dt": [
+          [
+            0
+          ],
+          -5,
+          [
+            [
+              "weapons",
+              1,
+              "Battle Axe"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.fwFYn6qyEaBxiyc2": {
+      "type": "npc",
+      "fields": {
+        "skills.athletics.modifier": [
+          [
+            5
+          ],
+          0,
+          []
+        ],
+        "skills.logic.modifier": [
+          [
+            -3
+          ],
+          2,
+          []
+        ]
+      }
+    },
+    "bestiary.gwDuPgh8A1E8iU2c": {
+      "type": "npc",
+      "fields": {
+        "secondary.de.modifier": [
+          [
+            6
+          ],
+          4,
+          []
+        ]
+      }
+    },
+    "bestiary.h4oDw2h6rWKp5ZSQ": {
+      "type": "npc",
+      "fields": {
+        "skills.unarmed.modifier": [
+          [
+            0
+          ],
+          15,
+          []
+        ]
+      }
+    },
+    "bestiary.h7OvxNbVwr51tOiZ": {
+      "type": "npc",
+      "fields": {
+        "weapons.3.ac": [
+          [
+            0
+          ],
+          -4,
+          [
+            [
+              "weapons",
+              3,
+              "Frag Grenade"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.hGDpi5M0bhodo18D": {
+      "type": "npc",
+      "fields": {
+        "skills.perception.modifier": [
+          [
+            1
+          ],
+          6,
+          []
+        ]
+      }
+    },
+    "bestiary.hVg9Gk1DdosQzYNL": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.s": [
+          [
+            4
+          ],
+          3,
+          [
+            [
+              "weapons",
+              1,
+              "Chainsaw [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.1.t": [
+          [
+            5
+          ],
+          4,
+          [
+            [
+              "weapons",
+              1,
+              "Chainsaw [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.4.flatDamage": [
+          [
+            32
+          ],
+          37,
+          [
+            [
+              "weapons",
+              4,
+              "Mace Glove [Set 4]"
+            ]
+          ]
+        ],
+        "weapons.5.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              5,
+              "Pipe Bomb [Set 4]"
+            ]
+          ]
+        ],
+        "weapons.5.dt": [
+          [
+            -5
+          ],
+          -10,
+          [
+            [
+              "weapons",
+              5,
+              "Pipe Bomb [Set 4]"
+            ]
+          ]
+        ],
+        "weapons.5.range": [
+          [
+            85
+          ],
+          65,
+          [
+            [
+              "weapons",
+              5,
+              "Pipe Bomb [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.hj4C5GrjC35jIYHJ": {
+      "type": "npc",
+      "fields": {
+        "secondary.st.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "secondary.wp.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "skills.intimidation.modifier": [
+          [
+            0
+          ],
+          20,
+          []
+        ]
+      }
+    },
+    "bestiary.iNkS7oo6tv6NrDcF": {
+      "type": "npc",
+      "fields": {
+        "weapons.4.b": [
+          [
+            4
+          ],
+          3,
+          [
+            [
+              "weapons",
+              4,
+              "Defender Pistol [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.4.s": [
+          [
+            3
+          ],
+          2,
+          [
+            [
+              "weapons",
+              4,
+              "Defender Pistol [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.4.t": [
+          [
+            4
+          ],
+          3,
+          [
+            [
+              "weapons",
+              4,
+              "Defender Pistol [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.iPTklEOVMbwo8snN": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.iVpsTlNtBivnVnG3": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.range": [
+          [
+            5
+          ],
+          15,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.ivBJI8jneqB8Uq5N": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "lightGuns",
+          [
+            [
+              "weapons",
+              2,
+              "Warhammer [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.3.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "lightGuns",
+          [
+            [
+              "weapons",
+              3,
+              "Large Metal Shield [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.4.dt": [
+          [
+            -10
+          ],
+          -15,
+          [
+            [
+              "weapons",
+              4,
+              "ZAP Gatling Laser [Set 3]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.izvVphsTdqvpZNCs": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.range": [
+          [
+            50
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "9mm SMG [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.j6mfBl8W9mYEVCEw": {
+      "type": "npc",
+      "fields": {
+        "details.size": [
+          [
+            "Medium"
+          ],
+          "Large",
+          []
+        ],
+        "health.trMax": [
+          [
+            0
+          ],
+          4,
+          []
+        ],
+        "skills.lightGuns.modifier": [
+          [
+            20
+          ],
+          15,
+          []
+        ],
+        "skills.perception.modifier": [
+          [
+            6
+          ],
+          4,
+          []
+        ],
+        "weapons.2.b": [
+          [
+            5
+          ],
+          3,
+          [
+            [
+              "weapons",
+              2,
+              "Auto Shotgun [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.2.s": [
+          [
+            4
+          ],
+          3,
+          [
+            [
+              "weapons",
+              2,
+              "Auto Shotgun [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.2.t": [
+          [
+            5
+          ],
+          4,
+          [
+            [
+              "weapons",
+              2,
+              "Auto Shotgun [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.jXJ7X1DRWnL1Rdii": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.jpPIZt4ItWvo0m0C": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.kBDcm2FvSF15USEe": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.b": [
+          [
+            5
+          ],
+          4,
+          [
+            [
+              "weapons",
+              1,
+              "Assault SMG"
+            ]
+          ]
+        ],
+        "weapons.1.s": [
+          [
+            4
+          ],
+          2,
+          [
+            [
+              "weapons",
+              1,
+              "Assault SMG"
+            ]
+          ]
+        ],
+        "weapons.1.t": [
+          [
+            5
+          ],
+          3,
+          [
+            [
+              "weapons",
+              1,
+              "Assault SMG"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.kPinXxHfJimwiEbu": {
+      "type": "npc",
+      "fields": {
+        "immunities": [
+          [
+            ""
+          ],
+          "Gas",
+          []
+        ],
+        "secondary.st.modifier": [
+          [
+            6
+          ],
+          4,
+          []
+        ],
+        "weapons.1.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Combat Knife"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.kTH4CL9pbKQyZ0cf": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Combat Knife"
+            ]
+          ]
+        ],
+        "weapons.1.dt": [
+          [
+            -5
+          ],
+          -10,
+          [
+            [
+              "weapons",
+              1,
+              "Combat Knife"
+            ]
+          ]
+        ],
+        "weapons.5.diceDamage": [
+          [
+            "3d6"
+          ],
+          "4d6",
+          [
+            [
+              "weapons",
+              5,
+              "Army Sniper Rifle [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.5.range": [
+          [
+            400
+          ],
+          600,
+          [
+            [
+              "weapons",
+              5,
+              "Army Sniper Rifle [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.klZqPgfoDCJUvCdJ": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.range": [
+          [
+            50
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "9mm SMG [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.kqejBY8xzSZEvq1i": {
+      "type": "npc",
+      "fields": {
+        "secondary.ap.modifier": [
+          [
+            0
+          ],
+          1,
+          []
+        ],
+        "skills.chance.modifier": [
+          [
+            -15
+          ],
+          0,
+          []
+        ]
+      }
+    },
+    "bestiary.lXE0aj9yNS0lW7Nl": {
+      "type": "npc",
+      "fields": {
+        "secondary.de.modifier": [
+          [
+            6
+          ],
+          4,
+          []
+        ]
+      }
+    },
+    "bestiary.mWStoRqIfQyBaKJv": {
+      "type": "npc",
+      "fields": {
+        "skills.athletics.modifier": [
+          [
+            5
+          ],
+          0,
+          []
+        ],
+        "skills.logic.modifier": [
+          [
+            -3
+          ],
+          2,
+          []
+        ]
+      }
+    },
+    "bestiary.n0xHk18z6xLW0V0r": {
+      "type": "npc",
+      "fields": {
+        "weapons.4.diceDamage": [
+          [
+            "5d4"
+          ],
+          "4d4",
+          [
+            [
+              "weapons",
+              4,
+              "ZAP Recharger Pistol"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.ngoMQGOufs6yapY4": {
+      "type": "npc",
+      "fields": {
+        "skills.animalHandling.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.blacksmith.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.chemistry.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.engineer.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.gunsmith.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.nkTq8oFUfBm6dS6d": {
+      "type": "npc",
+      "fields": {
+        "weapons.4.diceDamage": [
+          [
+            "5d4"
+          ],
+          "4d4",
+          [
+            [
+              "weapons",
+              4,
+              "ZAP Recharger Pistol"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.np0pAiu9HEKj323T": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.oVkXuTZfPPisa5rT": {
+      "type": "npc",
+      "fields": {
+        "primary.apl.base": [
+          [
+            3
+          ],
+          5,
+          []
+        ],
+        "secondary.wp.modifier": [
+          [
+            2
+          ],
+          0,
+          []
+        ]
+      }
+    },
+    "bestiary.p88oO21MxH8XzOni": {
+      "type": "npc",
+      "fields": {
+        "health.trMax": [
+          [
+            0
+          ],
+          3,
+          []
+        ],
+        "secondary.st.modifier": [
+          [
+            9
+          ],
+          7,
+          []
+        ],
+        "weapons.1.flatDamage": [
+          [
+            10
+          ],
+          9,
+          [
+            [
+              "weapons",
+              1,
+              "Crowbar"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.pAwQv5N6ERQ2m9cy": {
+      "type": "npc",
+      "fields": {
+        "weapons.3.ac": [
+          [
+            0
+          ],
+          -4,
+          [
+            [
+              "weapons",
+              3,
+              "Frag Grenade"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.pRxJfUSoTwxUmlpS": {
+      "type": "npc",
+      "fields": {
+        "weapons.4.b": [
+          [
+            4
+          ],
+          3,
+          [
+            [
+              "weapons",
+              4,
+              "Defender Pistol [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.4.s": [
+          [
+            3
+          ],
+          2,
+          [
+            [
+              "weapons",
+              4,
+              "Defender Pistol [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.4.t": [
+          [
+            4
+          ],
+          3,
+          [
+            [
+              "weapons",
+              4,
+              "Defender Pistol [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.pSI2K3mvu9RKoHnD": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.flatDamage": [
+          [
+            7
+          ],
+          6,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ],
+        "weapons.1.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.1.diceDamage": [
+          [
+            "2d8"
+          ],
+          "3d8",
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.1.dt": [
+          [
+            0
+          ],
+          -5,
+          [
+            [
+              "weapons",
+              1,
+              "Cavalry Sabre"
+            ]
+          ]
+        ],
+        "weapons.2.range": [
+          [
+            100
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.s": [
+          [
+            3
+          ],
+          4,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.2.t": [
+          [
+            4
+          ],
+          5,
+          [
+            [
+              "weapons",
+              2,
+              "Schmeisser [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.3.ac": [
+          [
+            -2
+          ],
+          -4,
+          [
+            [
+              "weapons",
+              3,
+              "Infantry Rifle [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.3.dt": [
+          [
+            0
+          ],
+          -5,
+          [
+            [
+              "weapons",
+              3,
+              "Infantry Rifle [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.pWQsiTLyhhQkwPD9": {
+      "type": "npc",
+      "fields": {
+        "weapons.3.ac": [
+          [
+            0
+          ],
+          -4,
+          [
+            [
+              "weapons",
+              3,
+              "Frag Grenade"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.pWUwK5TIMCUJARWw": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.qLVLswQi6iE2SRi5": {
+      "type": "npc",
+      "fields": {
+        "secondary.wp.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "weapons.2.ac": [
+          [
+            -6
+          ],
+          -4,
+          [
+            [
+              "weapons",
+              2,
+              "Rapier (Left, Attached)"
+            ]
+          ]
+        ],
+        "weapons.3.damageType": [
+          [
+            "Laser"
+          ],
+          "Plasma",
+          [
+            [
+              "weapons",
+              3,
+              "GORGON Gaze"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.qj6h1n0OTqTQGYly": {
+      "type": "npc",
+      "fields": {
+        "primary.mgt.base": [
+          [
+            4
+          ],
+          8,
+          []
+        ],
+        "primary.und.base": [
+          [
+            5
+          ],
+          4,
+          []
+        ],
+        "secondary.ap.modifier": [
+          [
+            -1
+          ],
+          0,
+          []
+        ],
+        "secondary.de.modifier": [
+          [
+            0
+          ],
+          1,
+          []
+        ],
+        "secondary.sq.modifier": [
+          [
+            0
+          ],
+          2,
+          []
+        ],
+        "secondary.st.modifier": [
+          [
+            0
+          ],
+          2,
+          []
+        ],
+        "secondary.wp.modifier": [
+          [
+            0
+          ],
+          2,
+          []
+        ],
+        "skills.athletics.modifier": [
+          [
+            12
+          ],
+          4,
+          []
+        ]
+      }
+    },
+    "bestiary.qnTFwPuRlRFR0QAZ": {
+      "type": "npc",
+      "fields": {
+        "weapons.2.range": [
+          [
+            50
+          ],
+          80,
+          [
+            [
+              "weapons",
+              2,
+              "9mm SMG [Set 2]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.qyOkdPBZENtKd4US": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.ac": [
+          [
+            -2
+          ],
+          -4,
+          [
+            [
+              "weapons",
+              1,
+              "Combat Knife"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.r8fOJBox3i7HLdwf": {
+      "type": "npc",
+      "fields": {
+        "secondary.de.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "weapons.2.range": [
+          [
+            250
+          ],
+          200,
+          [
+            [
+              "weapons",
+              2,
+              "Experimental Vulcan [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.3.flatDamage": [
+          [
+            29
+          ],
+          19,
+          [
+            [
+              "weapons",
+              3,
+              "Ogre Warhammer [Set 3]"
+            ]
+          ]
+        ],
+        "weapons.4.damageType": [
+          [
+            "Normal"
+          ],
+          "Explosive",
+          [
+            [
+              "weapons",
+              4,
+              "Power Fist [Set 4]"
+            ]
+          ]
+        ],
+        "weapons.5.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              5,
+              "Pipe Bomb [Set 4]"
+            ]
+          ]
+        ],
+        "weapons.5.range": [
+          [
+            105
+          ],
+          65,
+          [
+            [
+              "weapons",
+              5,
+              "Pipe Bomb [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.s1qLlAH5ItkSPFbu": {
+      "type": "npc",
+      "fields": {
+        "primary.obs.base": [
+          [
+            12
+          ],
+          10,
+          []
+        ],
+        "secondary.cc.failureModifier": [
+          [
+            0
+          ],
+          -1,
+          []
+        ],
+        "secondary.de.modifier": [
+          [
+            4
+          ],
+          5,
+          []
+        ],
+        "skills.perception.modifier": [
+          [
+            6
+          ],
+          10,
+          []
+        ],
+        "weapons.0.range": [
+          [
+            10
+          ],
+          5,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.sNr8arG1ndylw0Dm": {
+      "type": "npc",
+      "fields": {
+        "secondary.st.modifier": [
+          [
+            8
+          ],
+          6,
+          []
+        ],
+        "weapons.5.range": [
+          [
+            150
+          ],
+          225,
+          [
+            [
+              "weapons",
+              5,
+              "ZAP Laser Sniper Rifle [Set 3]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.so2mqNBcHI8D6yFZ": {
+      "type": "npc",
+      "fields": {
+        "immunities": [
+          [
+            ""
+          ],
+          "Knock Down, Radiation",
+          []
+        ]
+      }
+    },
+    "bestiary.tIJ1JSG7huhiEBnz": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.flatDamage": [
+          [
+            10
+          ],
+          11,
+          [
+            [
+              "weapons",
+              1,
+              "Hatchet"
+            ]
+          ]
+        ],
+        "weapons.2.b": [
+          [
+            5
+          ],
+          3,
+          [
+            [
+              "weapons",
+              2,
+              ".44 Revolver [Set 1]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.tUCY70jLfzQE1IX6": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.b": [
+          [
+            5
+          ],
+          4,
+          [
+            [
+              "weapons",
+              1,
+              "Assault SMG"
+            ]
+          ]
+        ],
+        "weapons.1.s": [
+          [
+            4
+          ],
+          2,
+          [
+            [
+              "weapons",
+              1,
+              "Assault SMG"
+            ]
+          ]
+        ],
+        "weapons.1.t": [
+          [
+            5
+          ],
+          3,
+          [
+            [
+              "weapons",
+              1,
+              "Assault SMG"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.tbGhzgfEAZ3ldWjY": {
+      "type": "npc",
+      "fields": {
+        "secondary.de.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "weapons.2.range": [
+          [
+            250
+          ],
+          200,
+          [
+            [
+              "weapons",
+              2,
+              "Experimental Vulcan [Set 2]"
+            ]
+          ]
+        ],
+        "weapons.3.flatDamage": [
+          [
+            29
+          ],
+          19,
+          [
+            [
+              "weapons",
+              3,
+              "Ogre Warhammer [Set 3]"
+            ]
+          ]
+        ],
+        "weapons.4.damageType": [
+          [
+            "Normal"
+          ],
+          "Explosive",
+          [
+            [
+              "weapons",
+              4,
+              "Power Fist [Set 4]"
+            ]
+          ]
+        ],
+        "weapons.5.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              5,
+              "Pipe Bomb [Set 4]"
+            ]
+          ]
+        ],
+        "weapons.5.range": [
+          [
+            105
+          ],
+          65,
+          [
+            [
+              "weapons",
+              5,
+              "Pipe Bomb [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.teVf58BZ1mIToFRa": {
+      "type": "npc",
+      "fields": {
+        "skills.survival.modifier": [
+          [
+            10
+          ],
+          15,
+          []
+        ]
+      }
+    },
+    "bestiary.u0SPxhz6FBcyE2xQ": {
+      "type": "npc",
+      "fields": {
+        "health.trMax": [
+          [
+            0
+          ],
+          3,
+          []
+        ],
+        "secondary.st.modifier": [
+          [
+            9
+          ],
+          7,
+          []
+        ],
+        "weapons.1.flatDamage": [
+          [
+            10
+          ],
+          9,
+          [
+            [
+              "weapons",
+              1,
+              "Crowbar"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.v8qJOvkV4cFiP7Hq": {
+      "type": "npc",
+      "fields": {
+        "health.trMax": [
+          [
+            0
+          ],
+          4,
+          []
+        ],
+        "skills.intimidation.modifier": [
+          [
+            0
+          ],
+          10,
+          []
+        ]
+      }
+    },
+    "bestiary.vnNKuroKLwIsbULT": {
+      "type": "npc",
+      "fields": {
+        "skills.athletics.modifier": [
+          [
+            5
+          ],
+          0,
+          []
+        ],
+        "skills.logic.modifier": [
+          [
+            -3
+          ],
+          2,
+          []
+        ]
+      }
+    },
+    "bestiary.wC2N475lOkGfFLne": {
+      "type": "npc",
+      "fields": {
+        "skills.animalHandling.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.blacksmith.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.chemistry.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.electronics.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.engineer.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ]
+      }
+    },
+    "bestiary.wMoPckeWqC4h7UCQ": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.ac": [
+          [
+            -4
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              1,
+              "Wight Blade"
+            ]
+          ]
+        ],
+        "weapons.1.s": [
+          [
+            3
+          ],
+          4,
+          [
+            [
+              "weapons",
+              1,
+              "Wight Blade"
+            ]
+          ]
+        ],
+        "weapons.1.t": [
+          [
+            4
+          ],
+          5,
+          [
+            [
+              "weapons",
+              1,
+              "Wight Blade"
+            ]
+          ]
+        ],
+        "weapons.4.ac": [
+          [
+            0
+          ],
+          -1,
+          [
+            [
+              "weapons",
+              4,
+              "Energy Grenade"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.wmzzHuKCPA9Awyr4": {
+      "type": "npc",
+      "fields": {
+        "secondary.ap.modifier": [
+          [
+            0
+          ],
+          1,
+          []
+        ],
+        "skills.perception.modifier": [
+          [
+            0
+          ],
+          6,
+          []
+        ]
+      }
+    },
+    "bestiary.xSBsnH22Acb5uo1s": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.diceDamage": [
+          [
+            "1d8"
+          ],
+          "2d8",
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.xs42lO9RjGKj90ER": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.range": [
+          [
+            5
+          ],
+          15,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.yEk6srvJaOsmeCnf": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.yYbE4oq7diPTLIyC": {
+      "type": "npc",
+      "fields": {
+        "details.size": [
+          [
+            "Medium"
+          ],
+          "Large",
+          []
+        ]
+      }
+    },
+    "bestiary.yg3RXTA4I64CRJ8V": {
+      "type": "npc",
+      "fields": {
+        "weapons.0.s": [
+          [
+            0
+          ],
+          3,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.yiDR87oZViPZP7tG": {
+      "type": "npc",
+      "fields": {
+        "secondary.wp.modifier": [
+          [
+            2
+          ],
+          0,
+          []
+        ],
+        "skills.blacksmith.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.chemistry.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.engineer.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.gunsmith.modifier": [
+          [
+            20
+          ],
+          0,
+          []
+        ],
+        "skills.perception.modifier": [
+          [
+            0
+          ],
+          3,
+          []
+        ],
+        "skills.sneak.modifier": [
+          [
+            0
+          ],
+          5,
+          []
+        ]
+      }
+    },
+    "bestiary.yuhhIeL4Ia3eqSFc": {
+      "type": "npc",
+      "fields": {
+        "weapons.3.ac": [
+          [
+            0
+          ],
+          -4,
+          [
+            [
+              "weapons",
+              3,
+              "Frag Grenade"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.yzszb1L4Iqx1Y0vp": {
+      "type": "npc",
+      "fields": {
+        "secondary.st.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "secondary.wp.modifier": [
+          [
+            4
+          ],
+          2,
+          []
+        ],
+        "weapons.3.b": [
+          [
+            6
+          ],
+          5,
+          [
+            [
+              "weapons",
+              3,
+              "ATM Auto Plasma Rifle [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.3.range": [
+          [
+            100
+          ],
+          150,
+          [
+            [
+              "weapons",
+              3,
+              "ATM Auto Plasma Rifle [Set 1]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.zBzkjEc4zDGS764P": {
+      "type": "npc",
+      "fields": {
+        "skills.athletics.modifier": [
+          [
+            5
+          ],
+          0,
+          []
+        ],
+        "skills.logic.modifier": [
+          [
+            -3
+          ],
+          2,
+          []
+        ]
+      }
+    },
+    "bestiary.zOBYUmPLijgTBSrk": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.s": [
+          [
+            4
+          ],
+          3,
+          [
+            [
+              "weapons",
+              1,
+              "Chainsaw [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.1.t": [
+          [
+            5
+          ],
+          4,
+          [
+            [
+              "weapons",
+              1,
+              "Chainsaw [Set 1]"
+            ]
+          ]
+        ],
+        "weapons.4.flatDamage": [
+          [
+            32
+          ],
+          37,
+          [
+            [
+              "weapons",
+              4,
+              "Mace Glove [Set 4]"
+            ]
+          ]
+        ],
+        "weapons.5.ac": [
+          [
+            0
+          ],
+          -2,
+          [
+            [
+              "weapons",
+              5,
+              "Pipe Bomb [Set 4]"
+            ]
+          ]
+        ],
+        "weapons.5.dt": [
+          [
+            -5
+          ],
+          -10,
+          [
+            [
+              "weapons",
+              5,
+              "Pipe Bomb [Set 4]"
+            ]
+          ]
+        ],
+        "weapons.5.range": [
+          [
+            85
+          ],
+          65,
+          [
+            [
+              "weapons",
+              5,
+              "Pipe Bomb [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.zYusGAaRT6dAiFX4": {
+      "type": "npc",
+      "fields": {
+        "secondary.ap.modifier": [
+          [
+            0
+          ],
+          1,
+          []
+        ],
+        "secondary.cc.failureModifier": [
+          [
+            0
+          ],
+          -1,
+          []
+        ],
+        "weapons.0.s": [
+          [
+            3
+          ],
+          2,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ],
+        "weapons.0.t": [
+          [
+            4
+          ],
+          3,
+          [
+            [
+              "weapons",
+              0,
+              "Unarmed Strike"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.zfR2cMFrb5h0aszn": {
+      "type": "npc",
+      "fields": {
+        "weapons.5.skill": [
+          [
+            "meleeWeapons"
+          ],
+          "archery",
+          [
+            [
+              "weapons",
+              5,
+              "Composite Bow [Set 4]"
+            ]
+          ]
+        ]
+      }
+    },
+    "bestiary.zvXye9VIeLh4PAc5": {
+      "type": "npc",
+      "fields": {
+        "weapons.1.ac": [
+          [
+            -2
+          ],
+          -4,
+          [
+            [
+              "weapons",
+              1,
+              "Combat Knife"
+            ]
+          ]
+        ]
+      }
+    },
+    "consumables.c1eQgEHpg1NK9Xmu": {
+      "type": "consumable",
+      "fields": {
+        "rarity": [
+          [
+            "Rare"
+          ],
+          "Radical",
+          []
+        ],
+        "value": [
+          [
+            240
+          ],
+          450,
+          []
+        ],
+        "weight": [
+          [
+            0.5
+          ],
+          1,
+          []
+        ]
+      }
+    },
+    "cybernetics.I949kOJICgYDXusT": {
+      "type": "cybernetic",
+      "fields": {
+        "value": [
+          [
+            49
+          ],
+          4000,
+          []
+        ]
+      }
+    },
+    "gear.mKThSbZchq3DotJs": {
+      "type": "gear",
+      "fields": {
+        "weight": [
+          [
+            1.5
+          ],
+          4,
+          []
+        ]
+      }
+    },
+    "gear.nb6jzVlxvVNcyUYQ": {
+      "type": "gear",
+      "fields": {
+        "value": [
+          [
+            15
+          ],
+          5,
+          []
+        ]
+      }
+    },
+    "legendary-items.ExOwJxio07dAe20w": {
+      "type": "weapon",
+      "fields": {
+        "weight": [
+          [
+            7
+          ],
+          5,
+          []
+        ]
+      }
+    },
+    "legendary-items.P8gnuwp0Z3cee4aL": {
+      "type": "armor",
+      "fields": {
+        "ratings.dr.helmet": [
+          [
+            0
+          ],
+          30,
+          []
+        ]
+      }
+    },
+    "legendary-items.XxCE8vYi7Ceqn2JH": {
+      "type": "gear",
+      "fields": {
+        "rarity": [
+          [
+            "Atomic"
+          ],
+          "Radical",
+          []
+        ]
+      }
+    },
+    "legendary-items.cLz6Nq2nvk3mZ3pf": {
+      "type": "gear",
+      "fields": {
+        "rarity": [
+          [
+            "Atomic"
+          ],
+          "Radical",
+          []
+        ]
+      }
+    },
+    "misc-items.7bpw00IJTn7YGddZ": {
+      "type": "misc",
+      "fields": {
+        "value": [
+          [
+            1
+          ],
+          5,
+          []
+        ]
+      }
+    },
+    "misc-items.89hprBBl3OOpzE3Z": {
+      "type": "misc",
+      "fields": {
+        "value": [
+          [
+            0.001
+          ],
+          0.01,
+          []
+        ]
+      }
+    },
+    "misc-items.ISjgOJehhgJJBgfA": {
+      "type": "misc",
+      "fields": {
+        "weight": [
+          [
+            0.2
+          ],
+          0.5,
+          []
+        ]
+      }
+    },
+    "misc-items.NwLgspuwYlTqIs1E": {
+      "type": "misc",
+      "fields": {
+        "weight": [
+          [
+            0.2
+          ],
+          0.5,
+          []
+        ]
+      }
+    },
+    "modifications.910zX1mxjzf9RXDE": {
+      "type": "mod",
+      "fields": {
+        "weight": [
+          [
+            3
+          ],
+          2,
+          []
+        ]
+      }
+    },
+    "modifications.CxnGqeWmRiT3ozhw": {
+      "type": "mod",
+      "fields": {
+        "rarity": [
+          [
+            "Radical"
+          ],
+          "Atomic",
+          []
+        ]
+      }
+    },
+    "modifications.QNiRyI5dJklowAJi": {
+      "type": "mod",
+      "fields": {
+        "value": [
+          [
+            1
+          ],
+          5,
+          []
+        ]
+      }
+    },
+    "modifications.U6NfqOWc2dt8aCOo": {
+      "type": "mod",
+      "fields": {
+        "weight": [
+          [
+            1
+          ],
+          1.5,
+          []
+        ]
+      }
+    },
+    "modifications.f7gtmNTvwVTnkNdx": {
+      "type": "mod",
+      "fields": {
+        "weight": [
+          [
+            10
+          ],
+          15,
+          []
+        ]
+      }
+    },
+    "vehicle-mods.BhZYh9c7v3ucLO6Z": {
+      "type": "vehicleMod",
+      "fields": {
+        "value": [
+          [
+            250
+          ],
+          230,
+          []
+        ]
+      }
+    },
+    "vehicle-mods.J2wwJfuLNcU0e8Rt": {
+      "type": "vehicleMod",
+      "fields": {
+        "rarity": [
+          [
+            "Rare"
+          ],
+          "Radical",
+          []
+        ]
+      }
+    },
+    "vehicles.1VJvYrVTLHJx99J2": {
+      "type": "vehicle",
+      "fields": {
+        "vehicles.0.ratings.ac.base": [
+          [
+            6
+          ],
+          4,
+          [
+            [
+              "vehicles",
+              0,
+              "Tractor"
+            ]
+          ]
+        ]
+      }
+    },
+    "vehicles.C9RJaQrmHwAndoex": {
+      "type": "vehicle",
+      "fields": {
+        "vehicles.0.diceDamage": [
+          [
+            ""
+          ],
+          "1d6",
+          [
+            [
+              "vehicles",
+              0,
+              "Caravan Wagon (Metal)"
+            ]
+          ]
+        ]
+      }
+    },
+    "vehicles.LRSPkADbitga6o2m": {
+      "type": "vehicle",
+      "fields": {
+        "vehicles.0.ratings.ac.base": [
+          [
+            1
+          ],
+          2,
+          [
+            [
+              "vehicles",
+              0,
+              "Motorboat"
+            ]
+          ]
+        ],
+        "vehicles.0.seating": [
+          [
+            1
+          ],
+          2,
+          [
+            [
+              "vehicles",
+              0,
+              "Motorboat"
+            ]
+          ]
+        ]
+      }
+    },
+    "vehicles.aGzwb39j43KJB69x": {
+      "type": "vehicle",
+      "fields": {
+        "vehicles.0.ratings.e.base": [
+          [
+            30
+          ],
+          35,
+          [
+            [
+              "vehicles",
+              0,
+              "Patrol Truck"
+            ]
+          ]
+        ],
+        "vehicles.0.ratings.f.base": [
+          [
+            20
+          ],
+          25,
+          [
+            [
+              "vehicles",
+              0,
+              "Patrol Truck"
+            ]
+          ]
+        ],
+        "vehicles.0.ratings.l.base": [
+          [
+            20
+          ],
+          25,
+          [
+            [
+              "vehicles",
+              0,
+              "Patrol Truck"
+            ]
+          ]
+        ],
+        "vehicles.0.ratings.n.base": [
+          [
+            30
+          ],
+          35,
+          [
+            [
+              "vehicles",
+              0,
+              "Patrol Truck"
+            ]
+          ]
+        ],
+        "vehicles.0.ratings.p.base": [
+          [
+            20
+          ],
+          25,
+          [
+            [
+              "vehicles",
+              0,
+              "Patrol Truck"
+            ]
+          ]
+        ]
+      }
+    },
+    "vehicles.fCVrwe1pCGLhh4Pq": {
+      "type": "vehicle",
+      "fields": {
+        "vehicles.0.diceDamage": [
+          [
+            ""
+          ],
+          "1d6",
+          [
+            [
+              "vehicles",
+              0,
+              "Caravan Wagon (Wood)"
+            ]
+          ]
+        ]
+      }
+    },
+    "weapons.4avISnf4PfcymdD4": {
+      "type": "weapon",
+      "fields": {
+        "dt": [
+          [
+            0
+          ],
+          -5,
+          []
+        ]
+      }
+    },
+    "weapons.5haos6dbowYqbeo9": {
+      "type": "weapon",
+      "fields": {
+        "capacityMax": [
+          [
+            6
+          ],
+          10,
+          []
+        ]
+      }
+    },
+    "weapons.8tUfwx5L435brtHt": {
+      "type": "weapon",
+      "fields": {
+        "range": [
+          [
+            50
+          ],
+          80,
+          []
+        ]
+      }
+    },
+    "weapons.DtxfQzyv1OrkATNi": {
+      "type": "weapon",
+      "fields": {
+        "range": [
+          [
+            5
+          ],
+          10,
+          []
+        ]
+      }
+    },
+    "weapons.EA4BftnMXYiddz4Q": {
+      "type": "weapon",
+      "fields": {
+        "range": [
+          [
+            220
+          ],
+          200,
+          []
+        ]
+      }
+    },
+    "weapons.EGShzXNfcM4kM6mb": {
+      "type": "weapon",
+      "fields": {
+        "range": [
+          [
+            120
+          ],
+          150,
+          []
+        ]
+      }
+    },
+    "weapons.HZDvIJ1NoEks5wrC": {
+      "type": "weapon",
+      "fields": {
+        "range": [
+          [
+            50
+          ],
+          80,
+          []
+        ]
+      }
+    },
+    "weapons.LOvkTCoeRVjv08AJ": {
+      "type": "weapon",
+      "fields": {
+        "b": [
+          [
+            5
+          ],
+          3,
+          []
+        ]
+      }
+    },
+    "weapons.O1zoKkyrgOwHbvc6": {
+      "type": "weapon",
+      "fields": {
+        "value": [
+          [
+            20
+          ],
+          30,
+          []
+        ]
+      }
+    },
+    "weapons.O2qa1lrTVEz8DhBw": {
+      "type": "weapon",
+      "fields": {
+        "t": [
+          [
+            0
+          ],
+          4,
+          []
+        ]
+      }
+    },
+    "weapons.P8eBltYyCDqvynSw": {
+      "type": "weapon",
+      "fields": {
+        "capacityMax": [
+          [
+            10
+          ],
+          5,
+          []
+        ]
+      }
+    },
+    "weapons.V43cL7hleSNVTWE3": {
+      "type": "weapon",
+      "fields": {
+        "value": [
+          [
+            300
+          ],
+          330,
+          []
+        ]
+      }
+    },
+    "weapons.V7sp66MXHjgpwT0g": {
+      "type": "weapon",
+      "fields": {
+        "flatDamage": [
+          [
+            15
+          ],
+          10,
+          []
+        ]
+      }
+    },
+    "weapons.VT3vxTkUMi6LN9w9": {
+      "type": "weapon",
+      "fields": {
+        "capacityMax": [
+          [
+            6
+          ],
+          5,
+          []
+        ]
+      }
+    },
+    "weapons.YBgIJvcyodIcgl41": {
+      "type": "weapon",
+      "fields": {
+        "capacityMax": [
+          [
+            6
+          ],
+          20,
+          []
+        ]
+      }
+    },
+    "weapons.YH4WWXvgIRzwRJec": {
+      "type": "weapon",
+      "fields": {
+        "weight": [
+          [
+            0
+          ],
+          2,
+          []
+        ]
+      }
+    },
+    "weapons.YQ6FwDIGvA67Zaxh": {
+      "type": "weapon",
+      "fields": {
+        "flatDamage": [
+          [
+            5
+          ],
+          10,
+          []
+        ]
+      }
+    },
+    "weapons.g0gIEVbXx5HT2Dz4": {
+      "type": "weapon",
+      "fields": {
+        "capacityMax": [
+          [
+            71
+          ],
+          30,
+          []
+        ]
+      }
+    },
+    "weapons.gN1tZ3XLZZM7sShP": {
+      "type": "weapon",
+      "fields": {
+        "s": [
+          [
+            2
+          ],
+          3,
+          []
+        ],
+        "t": [
+          [
+            3
+          ],
+          4,
+          []
+        ]
+      }
+    },
+    "weapons.mzDd5culqBFOmrFx": {
+      "type": "weapon",
+      "fields": {
+        "capacityMax": [
+          [
+            5
+          ],
+          8,
+          []
+        ]
+      }
+    },
+    "weapons.nQ7nE2b0OxKsFckP": {
+      "type": "weapon",
+      "fields": {
+        "weight": [
+          [
+            3
+          ],
+          2,
+          []
+        ]
+      }
+    },
+    "weapons.p5KLyqcpcSZJSqjN": {
+      "type": "weapon",
+      "fields": {
+        "capacityMax": [
+          [
+            6
+          ],
+          10,
+          []
+        ]
+      }
+    },
+    "weapons.sHa3fewVtl5YSa8z": {
+      "type": "weapon",
+      "fields": {
+        "weight": [
+          [
+            5
+          ],
+          4,
+          []
+        ]
+      }
+    },
+    "weapons.siBys4PHUPudo5Lh": {
+      "type": "weapon",
+      "fields": {
+        "flatDamage": [
+          [
+            12
+          ],
+          20,
+          []
+        ],
+        "range": [
+          [
+            50
+          ],
+          120,
+          []
+        ]
+      }
+    },
+    "weapons.y4Y4roVN1QG61K7F": {
+      "type": "weapon",
+      "fields": {
+        "range": [
+          [
+            80
+          ],
+          30,
+          []
+        ]
+      }
+    },
+    "weapons.yfsD6NZjhp0JvPhR": {
+      "type": "weapon",
+      "fields": {
+        "capacityMax": [
+          [
+            5
+          ],
+          10,
+          []
+        ]
+      }
+    }
+  }
+}

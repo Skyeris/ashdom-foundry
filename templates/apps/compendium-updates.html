@@ -1,0 +1,19 @@
+<section style="background:#050505;color:white;padding:14px;overflow:auto;height:100%;font-size:14px">
+<h2 style="color:#ffd700">Compendium Updates</h2>
+<select aria-label="Update mode" style="background:#ffd700;color:black;width:100%" {{#unless active}}disabled{{/unless}}>
+<option value="review">Review First</option><option value="automatic">Automatic on world startup</option><option value="disabled">Disabled</option></select>
+<p>Core, Survivors and Broadcaster’s Supplement • Items, NPCs and vehicles. Select a document to approve its listed corrections. Unlinked rows and ambiguous matches are skipped. Only unchanged fields with a known source qualify. Saved configurations, names, ammunition counts and equipped status stay intact.</p>
+{{#if active}}
+<button type="button" data-op="refresh" style="color:#ffd700">Refresh Review</button>
+{{#if saved}}<p>Documents in backup — {{saved}}. Restore checks for later edits. Automatic updates pause while a backup exists.</p>
+<button type="button" data-op="undo" style="color:#ffd700">Restore Last Update</button>
+<button type="button" data-op="clear" style="color:#ffd700">Clear Backup</button>{{/if}}
+{{else}}Only the active GM can apply updates.{{/if}}
+<h3 style="color:#ffd700">Pending documents ({{plans.length}})</h3>
+{{#each plans}}
+<label style="display:flex;align-items:center;color:#ffd700"><input type="checkbox" value="{{@index}}"> {{label}}</label>
+{{#each changes}}<details style="margin:5px 0 8px 20px"><summary>{{title}} • {{key}}</summary><div style="white-space:pre-wrap">{{old}} → {{next}}</div></details>{{/each}}
+{{/each}}
+{{#if active}}{{#unless saved}}{{#if plans.length}}<button type="button" data-op="apply" style="color:black;background:#ffd700">Apply Selected &amp; Back Up</button>{{/if}}{{/unless}}{{/if}}
+<details><summary style="color:#ffd700">Edited or configured fields preserved ({{preserved.length}})</summary>{{#each preserved}}<p>{{this}}</p>{{/each}}</details>
+</section>

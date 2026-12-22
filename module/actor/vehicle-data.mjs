@@ -49,7 +49,7 @@ export function createVehicleEntry(item) {
     return [key, rating];
   }));
   return {
-    name: String(item?.name ?? ""), type: String(source.type ?? source.category ?? ""),
+    sourceUuid: item?.uuid ?? "", name: String(item?.name ?? ""), type: String(source.type ?? source.category ?? ""),
     hpCurrent: positive(source.hpCurrent), hpMax: positive(source.hpMax),
     seating: Math.floor(positive(source.seating)),
     cwCurrent: 0, cwMax: positive(source.cwMax),
@@ -73,7 +73,7 @@ function cargoSchema() {
 
 function vehicleSchema() {
   return new fields.SchemaField({
-    name: text(), type: text(),
+    sourceUuid: text(), name: text(), type: text(),
     seating: number({ min: 0, integer: true }),
     hpCurrent: number({ min: 0 }), hpMax: number({ min: 0 }),
     cwCurrent: number({ min: 0 }), cwMax: number({ min: 0 }),

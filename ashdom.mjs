@@ -1,3 +1,4 @@
+import "./module/apps/compendium-updates.mjs";
 import {registerCrewRefresh} from './module/sheets/crew-controls.mjs';
 import {registerJournalHelp} from './module/sheets/journal-help.mjs';
 import {registerCustomSkills} from './module/actor/custom-skills.mjs';

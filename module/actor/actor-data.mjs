@@ -121,6 +121,7 @@ function createCriticalChance() {
 
 function createPerk() {
   return new fields.SchemaField({
+    sourceUuid: new fields.StringField({initial:""}),
     radius: new fields.NumberField({initial:null,nullable:true,min:0}),
     radiusUsePL: new fields.BooleanField({initial:null,nullable:true}),
     rank: new fields.NumberField({ initial: 0, integer: true, min: 0 }),
@@ -194,6 +195,9 @@ function createEquipmentMods() {
 
 function createArmor() {
   return new fields.SchemaField({
+    armorSetSourceUuid: new fields.StringField({initial:""}),
+    uaSourceUuid: new fields.StringField({initial:""}),
+    helmetSourceUuid: new fields.StringField({initial:""}),
     mods: createEquipmentMods(),
     name: new fields.StringField({ initial: "" }),
     helmetName: new fields.StringField({ initial: "" }),

@@ -40,6 +40,7 @@ export function mirrorEquipmentDrop(system, item, update, origin, actorType) {
   const armor = armors[index] ?? { name: "", helmetName: "", underArmorName: "", note: "", mods: [], equipped: false,
     condition: "Pristine", drDamage: 0, targetable: Object.fromEntries(locations.map(k=>[k,true])), hardplate: {},
     ratings: Object.fromEntries(ratingKeys.map(k=>[k,{base:0,ua:0,armorSet:0,helmet:0,modifier:0}])) };
+  armor[column+"SourceUuid"] = uuid;
   armor[nameField] = item.name;
   for (const key of ratingKeys) {
     armor.ratings[key] ??= {base:0,ua:0,armorSet:0,helmet:0,modifier:0};
