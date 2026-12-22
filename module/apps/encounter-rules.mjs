@@ -1,3 +1,4 @@
+const uniqueNPCs=new Set(["Pinky", "Governor Max Xavier", "Bishop Adam Durand", "Head Protector Scott Howlett"]);
 import {npcGroup} from '../actor/npc-groups.mjs';
 import {npcDefconLabel} from '../actor/npc-defcon.mjs';
 export const TIERS=['5 <','5 -','5 >','4 <','4 -','4 >','3','2','1'];
@@ -41,7 +42,7 @@ export function encounterPool(entries,selection){
  const min=TIERS.indexOf(selection.weakest),max=TIERS.indexOf(selection.strongest);
  if(min<0||max<min)throw Error('Choose a strongest tier at least as strong as the weakest tier.');
  const location=LOCATIONS[selection.location];if(!location)throw Error('Choose a location.');
- return entries.filter(e=>!(/unique characters|\bcopy\b/i.test(e.path+' '+e.name)))
+ return entries.filter(e=>!uniqueNPCs.has(e.name)&&!(/unique characters|\bcopy\b/i.test(e.path+' '+e.name)))
  .filter(e=>!selection.category||e.path===selection.category)
  .filter(e=>Array.isArray(e.customLocations)?selection.location==='Any Location'||e.customLocations.includes(selection.location):location.test(e.path+' '+e.name)).map(e=>candidate(e,selection.groups))
  .filter(e=>e.strength>=min&&e.strength<=max);
